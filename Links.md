@@ -2,6 +2,7 @@
 
  * [Noordergraf](https://erfgoedpartners.nl/sites/noordergraf/)
  * [TombReader](https://www.let.rug.nl/bos/tombreader/)
+     * [kaart](https://www.google.com/maps/d/u/0/edit?mid=1BVs6nCUi24pEckPhS4sjfykFVUINrtz0&usp=sharing)
  * [AlleGroningers](https://www.allegroningers.nl/)
  * [Stichting Dodenakkers](https://www.dodenakkers.nl/)
  * [Groninger gedenkwaardigheden](http://www.redmeralma.nl/gedenkwaardigheden.htm)
