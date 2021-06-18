@@ -6,6 +6,7 @@
  * [AlleGroningers](https://www.allegroningers.nl/)
  * [Stichting Dodenakkers](https://www.dodenakkers.nl/)
  * [Groninger gedenkwaardigheden](http://www.redmeralma.nl/gedenkwaardigheden.htm)
+ * [Begraafplaatsenonline](https://www.begraafplaatsenonline.nl/)
  * [Online Begraafplaatsen](https://www.online-begraafplaatsen.nl/)
  * [Graftombe.nl](https://www.graftombe.nl/)
 
