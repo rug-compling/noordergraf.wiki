@@ -4,11 +4,15 @@
  * [TombReader](https://www.let.rug.nl/bos/tombreader/)
      * [kaart](https://www.google.com/maps/d/u/0/edit?mid=1BVs6nCUi24pEckPhS4sjfykFVUINrtz0&usp=sharing)
  * [AlleGroningers](https://www.allegroningers.nl/)
- * [Stichting Dodenakkers](https://www.dodenakkers.nl/)
  * [Groninger gedenkwaardigheden](http://www.redmeralma.nl/gedenkwaardigheden.htm)
+ * [Stichting Dodenakkers](https://www.dodenakkers.nl/)
+ * [Graftombe.nl](https://www.graftombe.nl/)
  * [Begraafplaatsenonline](https://www.begraafplaatsenonline.nl/)
  * [Online Begraafplaatsen](https://www.online-begraafplaatsen.nl/)
- * [Graftombe.nl](https://www.graftombe.nl/)
+ * [Uitvaart-adresgids](https://www.uitvaart-adresgids.nl/)
+ * [Gedenk-cultuur](https://gedenk-cultuur.nl/)
+ * [Cuperus gedenken](https://www.cuperusgedenken.nl/)
+ * [Rijksmonumenten](https://rijksmonumenten.nl/)
 
 ## Data-formaten
 
