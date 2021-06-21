@@ -19,7 +19,9 @@
  * [Turtle](https://www.w3.org/TR/turtle/)
  * [Penman](https://penman.readthedocs.io/)
  * [semantic web](https://en.wikipedia.org/wiki/Semantic_Web)
+     * [OWL 2 Web Ontology Language](https://www.w3.org/TR/owl2-overview/)
      * [Semantic MediaWiki](https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki)
+
 
 ## Gestandaardiseerde data
 
@@ -37,6 +39,23 @@
 
  * zoektaal: [SPARQL](https://www.w3.org/TR/sparql11-query/)
      * [AllegroGraph](https://allegrograph.com/)
+         * gebruiksvriendelijk
          * free license of 5,000,000 triples; no-expiration
          * [documentatie](https://franz.com/agraph/support/documentation/current/agraph-introduction.html)
+     * [Blazegraph](https://blazegraph.com/)
+         * geen limiet
+         * web-interface minder handig dan van AllegroGraph
+     * [GraphDB](https://www.ontotext.com/products/graphdb/)
+         * oké?
+     * [NitroBase](https://nitrosbase.com/)
+         * ??
+     * [Oracle Database](https://www.oracle.com/database/technologies/)
+         * ??
+     * [Redland RDF Libraries](https://librdf.org/)
+         * om zelf applicaties mee te maken
      * [Virtuoso](http://vos.openlinksw.com/owiki/wiki/VOS)
+         * zeer geavanceerd
+         * pakket in Debian (niet de nieuwste)
+         * zeer moeilijk in gebruik
+         * slechte documentatie
+         
