@@ -47,15 +47,44 @@
          * web-interface minder handig dan van AllegroGraph
      * [GraphDB](https://www.ontotext.com/products/graphdb/)
          * oké?
+         * web-interface minder handig dan van AllegroGraph
      * [NitroBase](https://nitrosbase.com/)
          * ??
      * [Oracle Database](https://www.oracle.com/database/technologies/)
-         * ??
+         * installatie mislukt
      * [Redland RDF Libraries](https://librdf.org/)
          * om zelf applicaties mee te maken
+         * zit in Debian
+         * met kleinde demo-app, `rdfproc`, zie beneden
      * [Virtuoso](http://vos.openlinksw.com/owiki/wiki/VOS)
          * zeer geavanceerd
-         * pakket in Debian (niet de nieuwste)
+         * zit in Debian (niet de nieuwste)
          * zeer moeilijk in gebruik
          * slechte documentatie
          
+### rdfproc
+
+Gebruik, voorbeeld:
+
+```
+rdfproc database parse vb.ttl turtle
+ls -l database*
+```
+
+```
+rdfproc database query sparql - '
+  PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+  PREFIX : <https://noordergraf.rug.nl/pred/>
+  PREFIX t: <https://noordergraf.rug.nl/type/>
+  SELECT ?nam ?gen ?dob ?bname ?dod ?dname {
+    ?a rdf:type t:person.n.01 .
+    ?a :nam ?nam .
+    OPTIONAL { ?a rdf:type ?gen FILTER ( ?gen != t:person.n.01 ) }
+    OPTIONAL { ?a :dob ?dob }
+    OPTIONAL { ?a :dod ?dod }
+    OPTIONAL { ?a :pob ?pob . ?pob :placename ?bname }
+    OPTIONAL { ?a :pod ?pod . ?pod :placename ?dname }
+  }
+  ORDER BY ?nam
+'
+```
