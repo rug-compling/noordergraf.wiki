@@ -38,7 +38,7 @@
 ## Databases
 
  * zoektaal: [SPARQL](https://www.w3.org/TR/sparql11-query/)
-     * [AllegroGraph](https://allegrograph.com/)
+     * **[AllegroGraph](https://allegrograph.com/)**
          * gebruiksvriendelijk
          * free license of 5,000,000 triples; no-expiration
          * [documentatie](https://franz.com/agraph/support/documentation/current/agraph-introduction.html)
@@ -55,36 +55,9 @@
      * [Redland RDF Libraries](https://librdf.org/)
          * om zelf applicaties mee te maken
          * zit in Debian
-         * met kleinde demo-app, `rdfproc`, zie beneden
+         * extreem traag
      * [Virtuoso](http://vos.openlinksw.com/owiki/wiki/VOS)
          * zeer geavanceerd
          * zit in Debian (niet de nieuwste)
          * zeer moeilijk in gebruik
          * slechte documentatie
-         
-### rdfproc
-
-Gebruik, voorbeeld:
-
-```
-rdfproc database parse vb.ttl turtle
-ls -l database*
-```
-
-```
-rdfproc database query sparql - '
-  PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-  PREFIX : <https://noordergraf.rug.nl/pred/>
-  PREFIX t: <https://noordergraf.rug.nl/type/>
-  SELECT ?nam ?gen ?dob ?bname ?dod ?dname {
-    ?a rdf:type t:person.n.01 .
-    ?a :nam ?nam .
-    OPTIONAL { ?a rdf:type ?gen FILTER ( ?gen != t:person.n.01 ) }
-    OPTIONAL { ?a :dob ?dob }
-    OPTIONAL { ?a :dod ?dod }
-    OPTIONAL { ?a :pob ?pob . ?pob :placename ?bname }
-    OPTIONAL { ?a :pod ?pod . ?pod :placename ?dname }
-  }
-  ORDER BY ?nam
-'
-```
