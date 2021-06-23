@@ -15,6 +15,11 @@
  * [Rijksmonumenten](https://rijksmonumenten.nl/)
  * [Postcodes](https://www.postcode.nl/)
 
+## Literatuur
+
+ * [Your Guide to Cemetery Research](https://www.amazon.com/Cemetery-Research-Sharon-DeBartolo-Carmack/dp/1558705899)
+ * [Canon van het Nederlands funerair erfgoed](https://www.dodenakkers.nl/webshop/canon-van-het-nederlands-funerair-erfgoed.html)
+
 ## Data-formaten
 
  * [Turtle](https://www.w3.org/TR/turtle/)
