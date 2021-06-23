@@ -34,6 +34,7 @@
  * [iconclass](http://www.iconclass.org/)
  * [cidoc-crm](http://www.cidoc-crm.org/)
  * [icd-10](https://www.nictiz.nl/standaarden/icd-10/)
+ * [foaf](https://en.wikipedia.org/wiki/FOAF_(ontology))
 
 ## Databases
 
