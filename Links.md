@@ -36,6 +36,7 @@
  * [icd-10](https://www.nictiz.nl/standaarden/icd-10/)
  * [foaf](https://en.wikipedia.org/wiki/FOAF_(ontology))
  * [language](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
+     * [ISO 639-3](https://iso639-3.sil.org/)
 
 ## Databases
 
