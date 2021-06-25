@@ -12,7 +12,7 @@ SELECT ?a ?b (lang(?c) as ?lang) ?c {
 
 Tel de taaltags:
 
-```spaqrl
+```sparql
 PREFIX p: <https://noordergraf.rug.nl/pred/>
 PREFIX t: <https://noordergraf.rug.nl/type/>
 SELECT ?lang (count(?lang) as ?count) {
