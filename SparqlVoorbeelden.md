@@ -2,8 +2,6 @@
 Tekst met een taaltag:
 
 ```sparql
-PREFIX p: <https://noordergraf.rug.nl/pred/>
-PREFIX t: <https://noordergraf.rug.nl/type/>
 SELECT ?a ?b (lang(?c) as ?lang) ?c {
   ?a ?b ?c .
   FILTER ( langMatches(lang(?c), "*") )
@@ -13,8 +11,6 @@ SELECT ?a ?b (lang(?c) as ?lang) ?c {
 Tel de taaltags:
 
 ```sparql
-PREFIX p: <https://noordergraf.rug.nl/pred/>
-PREFIX t: <https://noordergraf.rug.nl/type/>
 SELECT ?lang (count(?lang) as ?count) {
   SELECT (lang(?c) as ?lang) {
     ?a ?b ?c .
