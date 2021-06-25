@@ -23,6 +23,7 @@
 ## Data-formaten
 
  * [Turtle](https://www.w3.org/TR/turtle/)
+     * [Turtle* en SPARQL*](https://w3c.github.io/rdf-star/)
  * [Penman](https://penman.readthedocs.io/)
  * [semantic web](https://en.wikipedia.org/wiki/Semantic_Web)
      * [OWL 2 Web Ontology Language](https://www.w3.org/TR/owl2-overview/)
@@ -57,8 +58,6 @@
      * [GraphDB](https://www.ontotext.com/products/graphdb/)
          * oké?
          * web-interface minder handig dan van AllegroGraph
-     * [NitroBase](https://nitrosbase.com/)
-         * ??
      * [Oracle Database](https://www.oracle.com/database/technologies/)
          * installatie mislukt
      * [Redland RDF Libraries](https://librdf.org/)
