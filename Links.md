@@ -26,9 +26,6 @@
  * [Turtle](https://www.w3.org/TR/turtle/)
      * [Turtle* en SPARQL*](https://w3c.github.io/rdf-star/)
  * [Penman](https://penman.readthedocs.io/)
- * [semantic web](https://en.wikipedia.org/wiki/Semantic_Web)
-     * [OWL 2 Web Ontology Language](https://www.w3.org/TR/owl2-overview/)
-     * [Semantic MediaWiki](https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki)
 
 
 ## Gestandaardiseerde data
@@ -45,6 +42,15 @@
  * [foaf](https://en.wikipedia.org/wiki/FOAF_(ontology))
  * [language](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
      * [ISO 639-3](https://iso639-3.sil.org/)
+ * [semantic web](https://en.wikipedia.org/wiki/Semantic_Web)
+     * [OWL 2 Web Ontology Language](https://www.w3.org/TR/owl2-overview/)
+     * [Semantic MediaWiki](https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki)
+ * [Platform Linked Data Nederland](https://www.pldn.nl/)
+ * [Wikipedia: Linked data](https://en.wikipedia.org/wiki/Linked_data)
+ * [Open Archives Initiative](https://www.openarchives.org/)
+ * [About: persoon](https://dbpedia.org/ontology/Person)
+ * [Linked Open Data | Nationaal Archief](https://www.nationaalarchief.nl/archiveren/kennisbank/linked-open-data)
+ * [Extension for Biographical Ontology (BIO)](http://dati.cdec.it/lod/bio-ext/)
 
 ## Databases
 
