@@ -25,6 +25,7 @@
 
  * [Turtle](https://www.w3.org/TR/turtle/)
      * [Turtle* en SPARQL*](https://w3c.github.io/rdf-star/)
+ * [TriG](https://www.w3.org/TR/trig/)
  * [Penman](https://penman.readthedocs.io/)
 
 
