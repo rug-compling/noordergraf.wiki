@@ -21,12 +21,14 @@ GROUP BY ?lang
 ORDER BY ?lang
 ```
 
-Foto's genomen binnen 10 km van Emmen. Dit voorbeeld is specifiek voor AllegroGraph:
+Query met afstanden zijn  specifiek voor AllegroGraph.
+
+Foto's genomen binnen 10 km van Emmen:
 
 ```sparql
 PREFIX p: <https://noordergraf.rug.nl/pred/>
 PREFIX t: <https://noordergraf.rug.nl/type/>
-PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>  
+PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
 PREFIX : <http://franz.com/ns/keyword#>
 
 select ?p {
@@ -34,5 +36,43 @@ select ?p {
   ?p nd:inCircle (p:nd
                   :lat 52.7811 :lon 6.8994
                   :units :km :radius 10   ) .
+}
+```
+
+Mensen geboren verder dan 400 km vanaf Emmen:
+
+```sparql
+PREFIX p: <https://noordergraf.rug.nl/pred/>
+PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
+PREFIX : <http://franz.com/ns/keyword#>
+
+select ?person ?place ?geo {
+  ?person p:pob ?pob .
+  ?pob p:nam ?place .
+  ?pob p:geo ?geo .
+  FILTER NOT EXISTS {
+    ?geo nd:inCircle (p:nd
+                      :lat 52.7811 :lon 6.8994
+                      :units :km :radius 400   ) .
+  }
+}
+```
+
+Mensen overleden verder dan 400 km vanaf Emmen:
+
+```sparql
+PREFIX p: <https://noordergraf.rug.nl/pred/>
+PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
+PREFIX : <http://franz.com/ns/keyword#>
+
+select ?person ?place ?geo {
+  ?person p:pod ?pob .
+  ?pob p:nam ?place .
+  ?pob p:geo ?geo .
+  FILTER NOT EXISTS {
+    ?geo nd:inCircle (p:nd
+                      :lat 52.7811 :lon 6.8994
+                      :units :km :radius 400   ) .
+  }
 }
 ```
