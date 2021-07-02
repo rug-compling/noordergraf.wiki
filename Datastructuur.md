@@ -127,7 +127,7 @@ TODO: Complete lijst van gebruikte predicaten
 
 Voorbeeld:
 
-```
+```turtle
 site:gr9722SNgroningen a t:burial_site.n.01 ;
   :sitename "Esserveld, Groningen" ;
   :osm <https://www.openstreetmap.org/way/94706315> ;
