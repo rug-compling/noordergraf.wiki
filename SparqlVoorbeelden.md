@@ -48,7 +48,7 @@ PREFIX : <http://franz.com/ns/keyword#>
 
 select ?person ?place ?geo {
   ?person p:pob ?pob .
-  ?pob p:nam ?place .
+  ?pob p:place ?place .
   ?pob p:geo ?geo .
   FILTER NOT EXISTS {
     ?geo nd:inCircle (p:nd
@@ -67,7 +67,7 @@ PREFIX : <http://franz.com/ns/keyword#>
 
 select ?person ?place ?geo {
   ?person p:pod ?pob .
-  ?pob p:nam ?place .
+  ?pob p:place ?place .
   ?pob p:geo ?geo .
   FILTER NOT EXISTS {
     ?geo nd:inCircle (p:nd
