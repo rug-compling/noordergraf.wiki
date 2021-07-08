@@ -111,6 +111,7 @@ Voorbeeld:
 ```turtle
 place:Garnwerd2755726 a t:place.n.01 ;
   :placename "Garnwerd" ;
+  gn:Feature <https://sws.geonames.org/2755726/> ;
   gn:featureCode <https://www.geonames.org/ontology#P.PPL> ;
   gn:locationMap <https://www.geonames.org/2755726/garnwerd.html> ;
   geo:lat 53.3042 ;
@@ -129,6 +130,7 @@ site:gr9722SNgroningen a t:burial_site.n.01 ;
   :sitename "Esserveld, Groningen" ;
   :osm <https://www.openstreetmap.org/way/94706315> ;
   :wikidata <https://www.wikidata.org/entity/Q2334369> ;
+  gn:Feature <https://sws.geonames.org/6951304/> ;
   gn:locationMap <https://www.geonames.org/6951304/esserveld.html> ;
   gn:featureCode <https://www.geonames.org/ontology#S.CMTY> ;
   schema:address [
