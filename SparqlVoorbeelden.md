@@ -26,34 +26,34 @@ Query met afstanden zijn  specifiek voor AllegroGraph.
 Foto's genomen binnen 10 km van Emmen:
 
 ```sparql
-PREFIX p: <https://noordergraf.rug.nl/pred/>
+PREFIX : <https://noordergraf.rug.nl/pred/>
 PREFIX t: <https://noordergraf.rug.nl/type/>
 PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
-PREFIX : <http://franz.com/ns/keyword#>
+PREFIX k: <http://franz.com/ns/keyword#>
 
 select ?p {
   ?p a t:photo.n.01 .
-  ?p nd:inCircle (p:nd
-                  :lat 52.7811 :lon 6.8994
-                  :units :km :radius 10   ) .
+  ?p nd:inCircle (:nd
+                  k:lat 52.7811 k:lon 6.8994
+                  k:units k:km k:radius 10   ) .
 }
 ```
 
 Mensen geboren verder dan 400 km vanaf Emmen:
 
 ```sparql
-PREFIX p: <https://noordergraf.rug.nl/pred/>
+PREFIX : <https://noordergraf.rug.nl/pred/>
 PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
-PREFIX : <http://franz.com/ns/keyword#>
+PREFIX k: <http://franz.com/ns/keyword#>
 
 select ?person ?place ?geo {
-  ?person p:pob ?pob .
-  ?pob p:place ?place .
-  ?pob p:geo ?geo .
+  ?person :pob ?pob .
+  ?pob :place ?place .
+  ?pob :geo ?geo .
   FILTER NOT EXISTS {
-    ?geo nd:inCircle (p:nd
-                      :lat 52.7811 :lon 6.8994
-                      :units :km :radius 400   ) .
+    ?geo nd:inCircle (:nd
+                      k:lat 52.7811 k:lon 6.8994
+                      k:units k:km k:radius 400   ) .
   }
 }
 ```
@@ -61,18 +61,18 @@ select ?person ?place ?geo {
 Mensen overleden verder dan 400 km vanaf Emmen:
 
 ```sparql
-PREFIX p: <https://noordergraf.rug.nl/pred/>
+PREFIX : <https://noordergraf.rug.nl/pred/>
 PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
-PREFIX : <http://franz.com/ns/keyword#>
+PREFIX k: <http://franz.com/ns/keyword#>
 
 select ?person ?place ?geo {
-  ?person p:pod ?pob .
-  ?pob p:place ?place .
-  ?pob p:geo ?geo .
+  ?person :pod ?pob .
+  ?pob :place ?place .
+  ?pob :geo ?geo .
   FILTER NOT EXISTS {
-    ?geo nd:inCircle (p:nd
-                      :lat 52.7811 :lon 6.8994
-                      :units :km :radius 400   ) .
+    ?geo nd:inCircle (:nd
+                      k:lat 52.7811 k:lon 6.8994
+                      k:units k:km k:radius 400   ) .
   }
 }
 ```
