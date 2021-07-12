@@ -44,6 +44,7 @@
  * [language](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
      * [ISO 639-3](https://iso639-3.sil.org/)
  * [semantic web](https://www.w3.org/standards/semanticweb/)
+     * [Wiki](https://www.w3.org/2001/sw/wiki/Main_Page)
      * [OWL 2 Web Ontology Language](https://www.w3.org/TR/owl2-overview/)
      * [Semantic MediaWiki](https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki)
  * [Platform Linked Data Nederland](https://www.pldn.nl/)
