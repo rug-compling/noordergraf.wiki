@@ -22,6 +22,8 @@ Daarbij worden de volgende predicaten en types gebruikt:
 @prefix site:   <https://noordergraf.rug.nl/site/> .
 @prefix tomb:   <https://noordergraf.rug.nl/tomb/> .
 
+@prefix ll: <http://franz.com/ns/allegrograph/5.0/geo/nd#_lat_la_-9.+1_+9.+1_+1.-4_+1.-3_lon_lo_-1.8+2_+1.8+2_+1.-4> .
+
 @prefix cc:     <https://creativecommons.org/ns#> .
 @prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix gn:     <http://www.geonames.org/ontology#> .
@@ -99,7 +101,7 @@ tomb:t00013.im1 a t:photo.n.01 ;
   :date "2019-09-25T16:48:54"^^xsd:dateTime ;
   geo:lat 53.1901 ;
   geo:long 6.5927 ;
-  :nd "+53.1901+006.5927"^^<http://franz.com/ns/allegrograph/5.0/geo/nd#_lat_la_-9.+1_+9.+1_+1.-4_+1.-3_lon_lo_-1.8+2_+1.8+2_+1.-4> .
+  :nd "+53.1901+006.5927"^^ll: .
 ```
 
 ## Plaatsen
@@ -116,7 +118,7 @@ place:Garnwerd2755726 a t:place.n.01 ;
   gn:locationMap <https://www.geonames.org/2755726/garnwerd.html> ;
   geo:lat 53.3042 ;
   geo:long 6.4931 ;
-  :nd "+53.3042+006.4931"^^<http://franz.com/ns/allegrograph/5.0/geo/nd#_lat_la_-9.+1_+9.+1_+1.-4_+1.-3_lon_lo_-1.8+2_+1.8+2_+1.-4> .
+  :nd "+53.3042+006.4931"^^ll: .
 ```
 
 ## Begraafplaatsen
@@ -143,5 +145,5 @@ site:gr9722SNgroningen a t:burial_site.n.01 ;
   ] ;
   geo:lat 53.1906 ;
   geo:long 6.5938 ;
-  :nd "+53.1906+006.5938"^^<http://franz.com/ns/allegrograph/5.0/geo/nd#_lat_la_-9.+1_+9.+1_+1.-4_+1.-3_lon_lo_-1.8+2_+1.8+2_+1.-4> .
+  :nd "+53.1906+006.5938"^^ll: .
 ```
