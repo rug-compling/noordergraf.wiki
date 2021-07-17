@@ -16,6 +16,9 @@
  * [Postcodes](https://www.postcode.nl/)
  * [Pluscodes](https://maps.google.com/pluscodes/)
  * [Topotijdreis](https://www.topotijdreis.nl/)
+ * [Geo URI](https://en.wikipedia.org/wiki/Geo_URI_scheme)
+ * [Geoforum](https://geoforum.nl/)
+ * [OSGeo.nl](https://osgeo.nl/)
 
 ## Literatuur
 
