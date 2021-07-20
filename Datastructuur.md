@@ -27,6 +27,7 @@ Daarbij worden de volgende predicaten en types gebruikt:
 @prefix cc:     <https://creativecommons.org/ns#> .
 @prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix gn:     <http://www.geonames.org/ontology#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
 ```
