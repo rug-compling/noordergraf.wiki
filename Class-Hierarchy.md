@@ -6,7 +6,7 @@
      * **Person**
          * **Male**
          * **Female**
-     * **GeoClass**
+     * **Geo**
          * *:geo* → `geo:Point`
          * *:nd* → `ll:`
          * **Place**
