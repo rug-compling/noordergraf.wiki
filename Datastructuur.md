@@ -10,8 +10,7 @@ Prefixen:
 
 Daarbij worden de volgende predicaten en types gebruikt:
 
- * `<https://noordergraf.rug.nl/pred/>` voor predicaten, bijvoorbeeld `dob`
- * `<https://noordergraf.rug.nl/type/>` voor types, bijvoorbeeld `burial_site.n.01`
+ * `<https://noordergraf.rug.nl/ns#>`
 
 ## Lijst van gebruikte prefixen
 
