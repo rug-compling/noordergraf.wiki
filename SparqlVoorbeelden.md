@@ -41,18 +41,18 @@ select ?p {
 Mensen geboren verder dan 400 km vanaf Emmen:
 
 ```sparql
-PREFIX : <https://noordergraf.rug.nl/nd#>
+PREFIX : <https://noordergraf.rug.nl/ns#>
 PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
 PREFIX k: <http://franz.com/ns/keyword#>
 
-select ?person ?place ?geo {
+select ?person ?name ?geo {
   ?person :pob ?pob .
+  ?pob :name ?name .
   ?pob :place ?place .
-  ?pob :geo ?geo .
   FILTER NOT EXISTS {
-    ?geo nd:inCircle (:nd
-                      k:lat 52.7811 k:lon 6.8994
-                      k:units k:km k:radius 400   ) .
+    ?place nd:inCircle (:nd
+                        k:lat 52.7811 k:lon 6.8994
+                        k:units k:km k:radius 400   ) .
   }
 }
 ```
@@ -64,14 +64,14 @@ PREFIX : <https://noordergraf.rug.nl/ns#>
 PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
 PREFIX k: <http://franz.com/ns/keyword#>
 
-select ?person ?place ?geo {
+select ?person ?name ?geo {
   ?person :pod ?pob .
+  ?pob :name ?name .
   ?pob :place ?place .
-  ?pob :geo ?geo .
   FILTER NOT EXISTS {
-    ?geo nd:inCircle (:nd
-                      k:lat 52.7811 k:lon 6.8994
-                      k:units k:km k:radius 400   ) .
+    ?place nd:inCircle (:nd
+                        k:lat 52.7811 k:lon 6.8994
+                        k:units k:km k:radius 400   ) .
   }
 }
 ```
