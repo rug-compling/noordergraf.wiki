@@ -3,19 +3,19 @@
 
  * **Class**
      * *:name* → `xsd:string`
-     * **person**
-         * **male**
-         * **female**
+     * **Person**
+         * **Male**
+         * **Female**
      * **GeoClass**
          * *:geo* → `geo:Point`
          * *:nd* → `ll:`
-         * **place**
+         * **Place**
              * *:geoCode* → `gn:featureCode`
              * *:geoMap* →  `gn:locationMap`
              * *:geoFeature* → `gn:Feature`
-         * **site**
+         * **Site**
              * *:address* → `schema:PostalAddress`
-         * **photo**
+         * **Photo**
              * *:file* → `xsd:string`
              * *dcterms:creator* → IRI of `xsd:string`
              * *dcterms:license* → IRI of `xsd:string`
