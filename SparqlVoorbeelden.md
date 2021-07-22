@@ -26,13 +26,12 @@ Query met afstanden zijn  specifiek voor AllegroGraph.
 Foto's genomen binnen 10 km van Emmen:
 
 ```sparql
-PREFIX : <https://noordergraf.rug.nl/pred/>
-PREFIX t: <https://noordergraf.rug.nl/type/>
+PREFIX : <https://noordergraf.rug.nl/ns#>
 PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
 PREFIX k: <http://franz.com/ns/keyword#>
 
 select ?p {
-  ?p a t:photo.n.01 .
+  ?p a :Photo .
   ?p nd:inCircle (:nd
                   k:lat 52.7811 k:lon 6.8994
                   k:units k:km k:radius 10   ) .
@@ -42,7 +41,7 @@ select ?p {
 Mensen geboren verder dan 400 km vanaf Emmen:
 
 ```sparql
-PREFIX : <https://noordergraf.rug.nl/pred/>
+PREFIX : <https://noordergraf.rug.nl/nd#>
 PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
 PREFIX k: <http://franz.com/ns/keyword#>
 
@@ -61,7 +60,7 @@ select ?person ?place ?geo {
 Mensen overleden verder dan 400 km vanaf Emmen:
 
 ```sparql
-PREFIX : <https://noordergraf.rug.nl/pred/>
+PREFIX : <https://noordergraf.rug.nl/ns#>
 PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
 PREFIX k: <http://franz.com/ns/keyword#>
 
