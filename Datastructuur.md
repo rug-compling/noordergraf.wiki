@@ -16,21 +16,21 @@ Daarbij worden de volgende predicaten en types gebruikt:
 ## Lijst van gebruikte prefixen
 
 ```turtle
-@prefix :       <https://noordergraf.rug.nl/pred/> .
-@prefix t:      <https://noordergraf.rug.nl/type/> .
-@prefix place:  <https://noordergraf.rug.nl/place/> .
-@prefix site:   <https://noordergraf.rug.nl/site/> .
-@prefix tomb:   <https://noordergraf.rug.nl/tomb/> .
+@prefix :        <https://noordergraf.rug.nl/pred/> .
+@prefix t:       <https://noordergraf.rug.nl/type/> .
+@prefix place:   <https://noordergraf.rug.nl/place/> .
+@prefix site:    <https://noordergraf.rug.nl/site/> .
+@prefix tomb:    <https://noordergraf.rug.nl/tomb/> .
 
 @prefix ll: <http://franz.com/ns/allegrograph/5.0/geo/nd#_lat_la_-9.+1_+9.+1_+1.-4_+1.-3_lon_lo_-1.8+2_+1.8+2_+1.-4> .
 
-@prefix cc:     <https://creativecommons.org/ns#> .
-@prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .
-@prefix gn:     <http://www.geonames.org/ontology#> .
-@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
-@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix geo:     <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix gn:      <http://www.geonames.org/ontology#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema:  <https://schema.org/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
 ```
 
 ## Graven
@@ -52,16 +52,16 @@ tomb:t00013 a t:tombstone.n.01 ;
   :sym t00013:s1 .
 
 t00013:c1 a t:village.n.02 ;
-  :geo place:Garnwerd2755726 ;
-  :place "GARNWERD" .
+  :place place:Garnwerd2755726 ;
+  :name "GARNWERD" .
 
 t00013:c2 a t:city.n.01 ;
-  :geo place:Groningen2755251 ;
-  :place "GRONINGEN" .
+  :place place:Groningen2755251 ;
+  :name "GRONINGEN" .
 
 t00013:c3 a t:village.n.02 ;
-  :geo place:SintAnnen2747294 ;
-  :place "SINT-ANNEN" .
+  :place place:SintAnnen2747294 ;
+  :name "SINT-ANNEN" .
 
 t00013:p1 a t:female.n.02 ;
   :dob "1895-12-14" ;
@@ -91,17 +91,20 @@ t00013:r1 a t:wife.n.01 ;
 t00013:s1 a t:frond.n.01 .
 
 t00013:im1 a t:photo.n.01 ;
-  # cc:attributionName "J. Doe" ;
-  cc:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-  # cc:license <https://creativecommons.org/licenses/by/4.0/> ;
-  # cc:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
-  # cc:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
-  # cc:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
-  # cc:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+  # dcterms:creator "J. Doe" ;
+  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+  # dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  # dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+  # dcterms:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+  # dcterms:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
+  # dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
   :file "t00013.jpg" ;
-  :date "2019-09-25T16:48:54"^^xsd:dateTime ;
-  geo:lat 53.1901 ;
-  geo:long 6.5927 ;
+  dcterms:date "2019-09-25T16:48:54"^^xsd:dateTime ;
+  :geo [
+    a geo:Point ;
+    geo:lat 53.1901 ;
+    geo:long 6.5927
+  ] ;
   :nd "+53.1901+006.5927"^^ll: .
 ```
 
@@ -114,11 +117,14 @@ Voorbeeld:
 ```turtle
 place:Garnwerd2755726 a t:place.n.01 ;
   :placename "Garnwerd" ;
-  gn:Feature <https://sws.geonames.org/2755726/> ;
-  gn:featureCode <https://www.geonames.org/ontology#P.PPL> ;
-  gn:locationMap <https://www.geonames.org/2755726/garnwerd.html> ;
-  geo:lat 53.3042 ;
-  geo:long 6.4931 ;
+  :geoFeature <https://sws.geonames.org/2755726/> ;
+  :geoCode <https://www.geonames.org/ontology#P.PPL> ;
+  :geoMap <https://www.geonames.org/2755726/garnwerd.html> ;
+  :geo [
+    a geo:Point ;
+    geo:lat 53.3042 ;
+    geo:long 6.4931
+  ] ;
   :nd "+53.3042+006.4931"^^ll: .
 ```
 
@@ -133,10 +139,10 @@ site:gr9722SNgroningen a t:burial_site.n.01 ;
   :sitename "Esserveld, Groningen" ;
   :osm <https://www.openstreetmap.org/way/94706315> ;
   :wikidata <https://www.wikidata.org/entity/Q2334369> ;
-  gn:Feature <https://sws.geonames.org/6951304/> ;
-  gn:locationMap <https://www.geonames.org/6951304/esserveld.html> ;
-  gn:featureCode <https://www.geonames.org/ontology#S.CMTY> ;
-  schema:address [
+  :geoFeature <https://sws.geonames.org/6951304/> ;
+  :geoMap <https://www.geonames.org/6951304/esserveld.html> ;
+  :geoCode <https://www.geonames.org/ontology#S.CMTY> ;
+  :address [
     a schema:PostalAddress ;
     schema:streetAddress "Esserweg 22" ;
     schema:addressLocality "Groningen" ;
@@ -144,7 +150,10 @@ site:gr9722SNgroningen a t:burial_site.n.01 ;
     schema:addressCountry "NL" ;
     schema:postalCode "9722 SN"
   ] ;
-  geo:lat 53.1906 ;
-  geo:long 6.5938 ;
+  :geo [
+    a geo:Point ;
+    geo:lat 53.1906 ;
+    geo:long 6.5938
+  ] ;
   :nd "+53.1906+006.5938"^^ll: .
 ```
