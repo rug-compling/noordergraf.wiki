@@ -16,21 +16,20 @@ Daarbij worden de volgende predicaten en types gebruikt:
 ## Lijst van gebruikte prefixen
 
 ```turtle
-@prefix :        <https://noordergraf.rug.nl/pred/> .
-@prefix t:       <https://noordergraf.rug.nl/type/> .
-@prefix place:   <https://noordergraf.rug.nl/place/> .
-@prefix site:    <https://noordergraf.rug.nl/site/> .
-@prefix tomb:    <https://noordergraf.rug.nl/tomb/> .
+@prefix :       <https://noordergraf.rug.nl/ns#> .
+@prefix place:  <https://noordergraf.rug.nl/place/> .
+@prefix site:   <https://noordergraf.rug.nl/site/> .
+@prefix tomb:   <https://noordergraf.rug.nl/tomb/> .
 
 @prefix ll: <http://franz.com/ns/allegrograph/5.0/geo/nd#_lat_la_-9.+1_+9.+1_+1.-4_+1.-3_lon_lo_-1.8+2_+1.8+2_+1.-4> .
 
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix geo:     <http://www.w3.org/2003/01/geo/wgs84_pos#> .
-@prefix gn:      <http://www.geonames.org/ontology#> .
-@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema:  <https://schema.org/> .
-@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc:     <http://purl.org/dc/terms/> .
+@prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix gn:     <http://www.geonames.org/ontology#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
 ```
 
 ## Graven
@@ -42,7 +41,7 @@ Voorbeeld:
 ```turtle
 @prefix t00013: <https://noordergraf.rug.nl/tomb/t00013#> .
 
-tomb:t00013 a t:tombstone.n.01 ;
+tomb:t00013 a :Tomb ;
   :image t00013:im1 ;
   :site site:gr9722SNgroningen ;
   :text "rustplaats / van / anje smit / geb. 14 dec. 1895 / te garnwerd / overl. 10 juni. 1931 / te groningen / en / helena reitsema / geb. 19 maart 1864 / te garnwerd / overl. 11 mei 1936 / te groningen / echtg. van / baltus smit / geb. 11 nov. 1862 / te sint annen / overl. 9 febr. 1948 / te groningen" ;
@@ -51,26 +50,26 @@ tomb:t00013 a t:tombstone.n.01 ;
        t00013:p3 ;
   :sym t00013:s1 .
 
-t00013:c1 a t:village.n.02 ;
+t00013:c1 a :Village.n.02 ;
   :place place:Garnwerd2755726 ;
   :name "GARNWERD" .
 
-t00013:c2 a t:city.n.01 ;
+t00013:c2 a :City.n.01 ;
   :place place:Groningen2755251 ;
   :name "GRONINGEN" .
 
-t00013:c3 a t:village.n.02 ;
+t00013:c3 a :Village.n.02 ;
   :place place:SintAnnen2747294 ;
   :name "SINT-ANNEN" .
 
-t00013:p1 a t:female.n.02 ;
+t00013:p1 a :Female ;
   :dob "1895-12-14" ;
   :dod "1931-06-10" ;
   :nam "ANJE SMIT" ;
   :pob t00013:c1 ;
   :pod t00013:c2 .
 
-t00013:p2 a t:female.n.02 ;
+t00013:p2 a :Female ;
   :dob "1864-03-19" ;
   :dod "1936-05-11" ;
   :nam "HELENA REITSMA" ;
@@ -78,28 +77,28 @@ t00013:p2 a t:female.n.02 ;
   :pod t00013:c2 ;
   :rol t00013:r1 .
 
-t00013:p3 a t:male.n.02 ;
+t00013:p3 a :Male ;
   :dob "1862-11-11" ;
   :dod "1948-02-09" ;
   :nam "BALTUS SMIT" ;
   :pob t00013:c3 ;
   :pod t00013:c2 .
 
-t00013:r1 a t:wife.n.01 ;
+t00013:r1 a :Wife.n.01 ;
   :tgt t00013:p3 .
 
-t00013:s1 a t:frond.n.01 .
+t00013:s1 a :Frond.n.01 .
 
-t00013:im1 a t:photo.n.01 ;
-  # dcterms:creator "J. Doe" ;
-  dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-  # dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  # dcterms:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
-  # dcterms:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
-  # dcterms:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
-  # dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+t00013:im1 a :Photo ;
+  # dc:creator "J. Doe" ;
+  dc:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+  # dc:license <https://creativecommons.org/licenses/by/4.0/> ;
+  # dc:license <https://creativecommons.org/licenses/by-nc/4.0/> ;
+  # dc:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+  # dc:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
+  # dc:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
   :file "t00013.jpg" ;
-  dcterms:date "2019-09-25T16:48:54"^^xsd:dateTime ;
+  dc:date "2019-09-25T16:48:54"^^xsd:dateTime ;
   :geo [
     a geo:Point ;
     geo:lat 53.1901 ;
@@ -115,7 +114,7 @@ TODO: Complete lijst van gebruikte predicaten
 Voorbeeld:
 
 ```turtle
-place:Garnwerd2755726 a t:place.n.01 ;
+place:Garnwerd2755726 a :Place ;
   :placename "Garnwerd" ;
   :geoFeature <https://sws.geonames.org/2755726/> ;
   :geoCode <https://www.geonames.org/ontology#P.PPL> ;
@@ -135,7 +134,7 @@ TODO: Complete lijst van gebruikte predicaten
 Voorbeeld:
 
 ```turtle
-site:gr9722SNgroningen a t:burial_site.n.01 ;
+site:gr9722SNgroningen a :Site ;
   :sitename "Esserveld, Groningen" ;
   :osm <https://www.openstreetmap.org/way/94706315> ;
   :wikidata <https://www.wikidata.org/entity/Q2334369> ;
