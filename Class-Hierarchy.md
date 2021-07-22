@@ -10,9 +10,9 @@
          * *:geo* → `geo:Point`
          * *:nd* → `ll:`
          * **place**
-             * *:geoCode* → `geonames:featureCode`
-             * *:geoMap* →  `geonames:locationMap`
-             * *:geoFeature* → `genoames:Feature`
+             * *:geoCode* → `gn:featureCode`
+             * *:geoMap* →  `gn:locationMap`
+             * *:geoFeature* → `gn:Feature`
          * **site**
              * *:address* → `schema:PostalAddress`
          * **photo**
