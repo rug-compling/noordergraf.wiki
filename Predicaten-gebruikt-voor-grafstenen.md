@@ -47,8 +47,8 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 
 Nieuwe predicaten gebruikt met turtle
 
-| naam | gebruik |
-|----|----|
-| text | complete, letterlijke tekst van de grafsteen |
-| site | de begraafplaats |
-| image | foto van de grafsteen |
+| naam | van | naar |gebruik |
+|----|----|----|----|
+| text | :Tomb | xsd:string | complete, letterlijke tekst van de grafsteen |
+| site | :Tomb | :Site | de begraafplaats |
+| image | :Tomb | :Photo | foto van de grafsteen |
