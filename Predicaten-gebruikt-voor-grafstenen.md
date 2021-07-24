@@ -44,3 +44,11 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | thm | theme (?) | 1. nadere specificatie bij beroepsaanduiding <br> 2. verwijzing naar persoon op afbeelding |
 | ttl | title | titel van een persoon |
 | txt | text | 1. grafschrift (gelijk aan `quo`) <br> 2. citaat uit de bijbel <br> 3. genest in een `quo` |
+
+Nieuwe predicaten gebruikt met turtle
+
+| naam | gebruik |
+|----|----|
+| text | complete, letterlijke tekst van de grafsteen |
+| site | de begraafplaats |
+| image | foto van de grafsteen |
