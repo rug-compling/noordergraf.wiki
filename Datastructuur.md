@@ -20,6 +20,8 @@ Daarbij worden de volgende predicaten en types gebruikt:
 @prefix site:   <https://noordergraf.rug.nl/site/> .
 @prefix tomb:   <https://noordergraf.rug.nl/tomb/> .
 
+@prefix hisco:  <https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=> .
+
 @prefix ll: <http://franz.com/ns/allegrograph/5.0/geo/nd#_lat_la_-9.+1_+9.+1_+1.-4_+1.-3_lon_lo_-1.8+2_+1.8+2_+1.-4> .
 
 @prefix dc:     <http://purl.org/dc/terms/> .
