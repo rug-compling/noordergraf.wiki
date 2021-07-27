@@ -16,6 +16,7 @@ Daarbij worden de volgende predicaten en types gebruikt:
 
 ```turtle
 @prefix :       <https://noordergraf.rug.nl/ns#> .
+@prefix img:    <https://noordergraf.rug.nl/img/> .
 @prefix place:  <https://noordergraf.rug.nl/place/> .
 @prefix site:   <https://noordergraf.rug.nl/site/> .
 @prefix tomb:   <https://noordergraf.rug.nl/tomb/> .
