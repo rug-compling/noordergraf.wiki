@@ -54,6 +54,7 @@
      * [SKOS Simple Knowledge Organization System Primer](https://www.w3.org/TR/skos-primer/)
      * [OWL 2 Web Ontology Language](https://www.w3.org/TR/owl2-overview/)
      * [Semantic MediaWiki](https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki)
+     * [Wikidata Query Builder](https://query.wikidata.org/querybuilder/)
  * Standaarden voorgeschreven door Nederlandse overheid
      * [SKOS](https://www.forumstandaardisatie.nl/open-standaarden/skos)
      * [OWMS](https://www.forumstandaardisatie.nl/open-standaarden/owms)
