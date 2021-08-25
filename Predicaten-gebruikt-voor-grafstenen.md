@@ -52,3 +52,5 @@ Nieuwe predicaten gebruikt met turtle
 | text | :Tomb | xsd:string | complete, letterlijke tekst van de grafsteen |
 | site | :Tomb | :Site | de begraafplaats |
 | image | :Tomb | :Photo | foto van de grafsteen |
+
+Laatste `image` moet `picture` worden, omdat `image` de oude `img` gaat vervangen.
