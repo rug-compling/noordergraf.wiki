@@ -1,6 +1,6 @@
 Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moet herzien worden voor gebruik in turtle-notatie.
 
-| afk | voluit | van | naar |gebruik |
+| afk | nieuwe naam | van | naar |gebruik |
 |----|----|----|----|----|
 | aft | after | | | volgend op een andere tijdelijkheid  |
 | age | age | | | leeftijd bij overlijden |
@@ -10,8 +10,8 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | bef | before | | | voorafgaand aan een andere tijdelijkheid |
 | beg | begin | | | sinds startdatum |
 | dat | date | | :Date | datum |
-| dob | date of birth | :Person | :Date | geboortedatum |
-| dod | date of death | :Person | :Date | datum van overlijden |
+| dob | dateOfBirth | :Person | :Date | geboortedatum |
+| dod | dateOfDeath | :Person | :Date | datum van overlijden |
 | dur | duration | | | duur |
 | end | end | | | tot, einddatum |
 | ent | entry | :Tomb | :Person | een begravene |
@@ -29,8 +29,8 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | ord | ordinal (?) | | xsd:integer | gebruikt voor nummer van bijbelvers of bijbelhoofdstuk, zie https://github.com/rug-compling/noordergraf/issues/14 |
 | org | organisation | | | organisatie, bedrijf, school, instelling |
 | pfx | prefix | | xsd:string | voorvoegsel, voorafgaand aan een naam |
-| pob | place of birth | :Person | | geboorteplaats |
-| pod | place of death | :Person | | plaats van overlijden |
+| pob | placeOfBirth | :Person | | geboorteplaats |
+| pod | placeOfDeath | :Person | | plaats van overlijden |
 | prt | part | | | 1. deel van samengesteld symbool <br> 2. deel van bijbeltekst |
 | qua | quantity | | xsd:decimal | hoeveelheid |
 | quo | quote | | xsd:string | grafschrift |
