@@ -16,7 +16,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | end | end | | | tot, einddatum |
 | ent | entry | :Tomb | :Person | een begravene |
 | hco | hisco | | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) |
-| img | image | | | een afbeelding (foto, tekening, reliëf) op de grafsteen |
+| img | picture | | | een afbeelding (foto, tekening, reliëf) op de grafsteen |
 | lan | language | | | moet weg |
 | lit | ? | | xsd:string | tekst, letterlijke omschrijving van een relatie, "ONZEN GELIEFDEN HERDER EN LERAAR" |
 | loc | location | | | plaats, anders dan `pob` en `pod` |
@@ -52,5 +52,3 @@ Nieuwe predicaten gebruikt met turtle
 | text | :Tomb | xsd:string | complete, letterlijke tekst van de grafsteen |
 | site | :Tomb | :Site | de begraafplaats |
 | image | :Tomb | :Photo | foto van de grafsteen |
-
-Laatste `image` moet `picture` worden, omdat `image` de oude `img` gaat vervangen.
