@@ -9,7 +9,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | att | attribute | | | bijvoeglijk naamwoord |
 | bef | before | :Role | :Role | voorafgaand aan een andere tijdelijkheid |
 | beg | begin | :Role | :Date | heeft eigenschap sinds datum |
-| dat | date | | :Date | datum |
+| dat | date | | :Date | datum (komt maar 1 keer voor? t00713) |
 | dob | dateOfBirth | :Person | :Date | geboortedatum |
 | dod | dateOfDeath | :Person | :Date | datum van overlijden |
 | dur | duration | :Role | :Measure | tijdsduur |
