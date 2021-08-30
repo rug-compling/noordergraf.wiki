@@ -32,7 +32,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | pob | placeOfBirth | :Person | | geboorteplaats |
 | pod | placeOfDeath | :Person | | plaats van overlijden |
 | prt | part | | | 1. deel van samengesteld symbool <br> 2. deel van bijbeltekst |
-| qua | quantity | | xsd:decimal | hoeveelheid |
+| qua | quantity | :Measure | xsd:decimal | hoeveelheid |
 | quo | quote | | xsd:string | grafschrift |
 | ref | reference | | | verwijzing naar bijbeltekst |
 | rol | role | :Person | :Role | een familierelatie, van subject naar type relatie |
