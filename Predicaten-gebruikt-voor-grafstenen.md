@@ -40,7 +40,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | sub | sub (?) | | | 1. onderdeel van samengestelde waarde (bij `age`) <br> 2. i.p.v. `mem` bij groep als een aantal wordt genoemd |
 | sup | ? | | | eenmalig gebruik bij symbool, `pigeon.n.01 sup branch.n.02`, voor duif met tak in de snavel |
 | sym | symbol | :Tomb | | een grafsymbool |
-| tgt | target | | | een familierelatie, van type relatie naar object |
+| tgt | target | :Role | :Person | een familierelatie, van type relatie naar object |
 | thm | theme (?) | | | 1. nadere specificatie bij beroepsaanduiding <br> 2. verwijzing naar persoon op afbeelding |
 | ttl | title | | | 1. titel van een persoon <br> 2. titel van een functie |
 | txt | text | | xsd:string | 1. grafschrift (gelijk aan `quo`) <br> 2. citaat uit de bijbel <br> 3. genest in een `quo` |
