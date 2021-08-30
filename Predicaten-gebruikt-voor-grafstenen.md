@@ -35,7 +35,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | qua | quantity | | xsd:decimal | hoeveelheid |
 | quo | quote | | xsd:string | grafschrift |
 | ref | reference | | | verwijzing naar bijbeltekst |
-| rol | role | | | een familierelatie, van subject naar type relatie |
+| rol | role | :Person | :Role | een familierelatie, van subject naar type relatie |
 | sfx | suffix | | xsd:string | toevoeging achter de naam |
 | sub | sub (?) | | | 1. onderdeel van samengestelde waarde (bij `age`) <br> 2. i.p.v. `mem` bij groep als een aantal wordt genoemd |
 | sup | ? | | | eenmalig gebruik bij symbool, `pigeon.n.01 sup branch.n.02`, voor duif met tak in de snavel |
