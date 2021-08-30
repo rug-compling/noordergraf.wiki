@@ -7,7 +7,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | agt | agent  | | | ? (komt alleen voor op `t00498`) |
 | apx | approximately | | | problematisch, zie https://github.com/rug-compling/noordergraf/issues/17 |
 | att | attribute | | | bijvoeglijk naamwoord |
-| bef | before | | | voorafgaand aan een andere tijdelijkheid |
+| bef | before | :Role | :Role | voorafgaand aan een andere tijdelijkheid |
 | beg | begin | | | sinds startdatum |
 | dat | date | | :Date | datum |
 | dob | dateOfBirth | :Person | :Date | geboortedatum |
