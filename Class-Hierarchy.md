@@ -10,6 +10,11 @@
      * **Person**
          * **Male**
          * **Female**
+     * **Location**
+         * **Country**
+         * **State**
+         * **City**
+         * **Town**
      * **Role**
          * **Family**
          * **Occupation**
