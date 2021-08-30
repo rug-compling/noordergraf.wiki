@@ -15,7 +15,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | dur | duration | | | duur |
 | end | end | | | tot, einddatum |
 | ent | entity | :Tomb | :Person | entiteit op een grafsteen |
-| hco | hisco | | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) |
+| hco | hisco | :Occupation | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) |
 | img | picture | | | een afbeelding (foto, tekening, reliëf) op de grafsteen |
 | lan | language | | | moet weg |
 | lit | ? | | xsd:string | tekst, letterlijke omschrijving van een relatie, "ONZEN GELIEFDEN HERDER EN LERAAR" |
@@ -23,7 +23,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | mem | member | | | 1. deel, lid <br> 2. (tijd)eenheid (bij een leeftijd) |
 | nam | name | | xsd:string | 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen |
 | num | number | | xsd:integer | aantal, bij symbolen |
-| occ | occupation | | | beroep, functie, positie |
+| occ | occupation | :Person | :Occupation | beroep, functie, positie |
 | op1 | operant 1 (?) | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 | op2 | operant 2 (?) | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 | ord | ordinal (?) | | xsd:integer | gebruikt voor nummer van bijbelvers of bijbelhoofdstuk, zie https://github.com/rug-compling/noordergraf/issues/14 |
