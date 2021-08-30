@@ -21,7 +21,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | lit | ? | | xsd:string | tekst, letterlijke omschrijving van een relatie, "ONZEN GELIEFDEN HERDER EN LERAAR" |
 | loc | location | | | plaats, anders dan `pob` en `pod` |
 | mem | member | | | 1. deel, lid <br> 2. (tijd)eenheid (bij een leeftijd) |
-| nam | proper name | | xsd:string | naam van een persoon, plaats, organisatie 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen |
+| nam | proper name | | xsd:string | naam van een persoon, plaats, organisatie<br> 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen |
 | num | number | | xsd:integer | aantal, bij symbolen |
 | occ | occupation | :Person | :Occupation | beroep, functie, positie |
 | op1 | operant 1 (?) | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
