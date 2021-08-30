@@ -3,7 +3,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | afk | nieuwe naam | van | naar |gebruik |
 |----|----|----|----|----|
 | aft | after | | | volgend op een andere tijdelijkheid  |
-| age | age | | | leeftijd bij overlijden |
+| age | age | :Person | :Measure | leeftijd bij overlijden |
 | agt | ?  | | | ? (komt alleen voor op `t00498`) |
 | apx | approximately | | | problematisch, zie https://github.com/rug-compling/noordergraf/issues/17 |
 | att | ? | | | bijvoeglijk naamwoord |
