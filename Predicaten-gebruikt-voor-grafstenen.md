@@ -17,7 +17,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | ent | entity | :Tomb | :Person | entiteit op een grafsteen |
 | hco | hisco | :Occupation | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) |
 | img | picture | | | een afbeelding (foto, tekening, reliëf) op de grafsteen |
-| lan | language | | | moet weg |
+| <s>lan</s> | <s>language</s> | | | vervalt |
 | lit | ? | | xsd:string | tekst, letterlijke omschrijving van een relatie, "ONZEN GELIEFDEN HERDER EN LERAAR" |
 | loc | location | | | plaats, anders dan `pob` en `pod` |
 | mem | member | | | 1. deel, lid <br> 2. (tijd)eenheid (bij een leeftijd) |
