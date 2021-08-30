@@ -4,7 +4,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 |----|----|----|----|----|
 | aft | after | :Role | :Role | volgend op een andere tijdelijkheid  |
 | age | age | :Person | :Measure | leeftijd bij overlijden |
-| agt | agent  | | | ? (komt alleen voor op `t00498`) |
+| agt | agent  | | | ? (komt alleen voor op `t00498`) kan weg |
 | apx | approximately | | | problematisch, zie https://github.com/rug-compling/noordergraf/issues/17 |
 | att | attribute | | | bijvoeglijk naamwoord |
 | bef | before | :Role | :Role | voorafgaand aan een andere tijdelijkheid |
@@ -12,7 +12,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | dat | date | | :Date | datum |
 | dob | dateOfBirth | :Person | :Date | geboortedatum |
 | dod | dateOfDeath | :Person | :Date | datum van overlijden |
-| dur | duration | | | duur |
+| dur | duration | :Role | :Measure | tijdsduur |
 | end | end | | | tot, einddatum |
 | ent | entity | :Tomb | :Person | entiteit op een grafsteen |
 | hco | hisco | :Occupation | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) |
