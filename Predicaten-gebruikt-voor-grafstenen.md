@@ -29,8 +29,8 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | ord | ordinal (?) | | xsd:integer | gebruikt voor nummer van bijbelvers of bijbelhoofdstuk, zie https://github.com/rug-compling/noordergraf/issues/14 |
 | org | organisation | | | organisatie, bedrijf, school, instelling |
 | pfx | prefix | | xsd:string | voorvoegsel, voorafgaand aan een naam |
-| pob | placeOfBirth | :Person | | geboorteplaats |
-| pod | placeOfDeath | :Person | | plaats van overlijden |
+| pob | placeOfBirth | :Person | :Location | geboorteplaats |
+| pod | placeOfDeath | :Person | :Location | plaats van overlijden |
 | prt | part | | | 1. deel van samengesteld symbool <br> 2. deel van bijbeltekst |
 | qua | quantity | :Measure | xsd:decimal | hoeveelheid |
 | quo | quote | | xsd:string | grafschrift |
