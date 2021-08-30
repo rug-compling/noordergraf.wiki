@@ -6,6 +6,9 @@
      * **Person**
          * **Male**
          * **Female**
+     * **Role**
+         * **Family**
+         * **Occupation**
      * **Geo**
          * *:geo* → `geo:Point`
          * *:nd* → `ll:`
