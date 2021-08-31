@@ -14,7 +14,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | dod | dateOfDeath | :Person | :Date | datum van overlijden |
 | dur | duration | :Role | :Measure | tijdsduur |
 | end | end | :Rol | :Date | heeft eigenschap tot datum |
-| ent | entity | :Tomb | :Person | entiteit op een grafsteen |
+| ent | entity | :Tomb | :Person | entiteit op een grafsteen <br> 1. iemand die hier begraven is <br> 2. iemand gerelateerd aan degene die hier begraven is |
 | hco | hisco | :Occupation | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) |
 | img | picture | | | een afbeelding (foto, tekening, reliëf) op de grafsteen |
 | <s>lan</s> | <s>language</s> | | | vervalt |
