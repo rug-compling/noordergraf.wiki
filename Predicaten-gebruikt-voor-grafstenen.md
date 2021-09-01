@@ -29,7 +29,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | op2 | operant 2 (?) | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 | ord | ordinal (?) | | xsd:integer | gebruikt voor nummer van bijbelvers of bijbelhoofdstuk, zie https://github.com/rug-compling/noordergraf/issues/14 |
 | org | organisation | | | organisatie, bedrijf, school, instelling |
-| pfx | prefix | | xsd:string | voorvoegsel, voorafgaand aan een naam |
+| pfx | prefix | :Person | xsd:string | voorvoegsel, voorafgaand aan een naam |
 | pob | placeOfBirth | :Person | :Location | geboorteplaats |
 | pod | placeOfDeath | :Person | :Location | plaats van overlijden |
 | prt | part | | | 1. deel van samengesteld symbool <br> 2. deel van bijbeltekst |
@@ -37,7 +37,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | quo | quote | | xsd:string | grafschrift |
 | ref | reference | | | verwijzing naar bijbeltekst |
 | rol | role | :Person | :Role | een familierelatie, van subject naar type relatie |
-| sfx | suffix | | xsd:string | toevoeging achter de naam |
+| sfx | suffix | :Person | xsd:string | toevoeging achter de naam |
 | sub | sub (?) | | | 1. onderdeel van samengestelde waarde (bij `age`) <br> 2. i.p.v. `mem` bij groep als een aantal wordt genoemd |
 | sup | ? | | | eenmalig gebruik bij symbool, `pigeon.n.01 sup branch.n.02`, voor duif met tak in de snavel |
 | sym | symbol | :Tomb | | een grafsymbool |
