@@ -40,7 +40,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | sfx | suffix | :Person | xsd:string | toevoeging achter de naam |
 | sub | sub (?) | | | 1. onderdeel van samengestelde waarde (bij `age`) <br> 2. i.p.v. `mem` bij groep als een aantal wordt genoemd |
 | <s>sup</s> | <s>supports</s> | | | eenmalig gebruik bij symbool, `pigeon.n.01 sup branch.n.02`, voor duif met tak in de snavel (vervalt voorlopig) |
-| sym | symbol | :Tomb | | een grafsymbool |
+| sym | symbol | :Tomb | Getty Vocabulary |  |
 | tgt | target | :Role | :Person | een familierelatie, van type relatie naar object |
 | thm | theme (?) | | | 1. nadere specificatie bij beroepsaanduiding <br> 2. verwijzing naar persoon op afbeelding |
 | ttl | title | :Person | xsd:string | 1. titel van een persoon <br> 2. titel van een functie |
