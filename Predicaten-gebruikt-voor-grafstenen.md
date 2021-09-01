@@ -28,7 +28,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | op1 | operant 1 (?) | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 | op2 | operant 2 (?) | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 | ord | ordinal (?) | | xsd:integer | gebruikt voor nummer van bijbelvers of bijbelhoofdstuk, zie https://github.com/rug-compling/noordergraf/issues/14 |
-| org | organisation | | | organisatie, bedrijf, school, instelling |
+| org | organisation | :Occupation | :Organisation | organisatie, bedrijf, school, instelling |
 | pfx | prefix | :Person | xsd:string | voorvoegsel, voorafgaand aan een naam |
 | pob | placeOfBirth | :Person | :Location | geboorteplaats |
 | pod | placeOfDeath | :Person | :Location | plaats van overlijden |
