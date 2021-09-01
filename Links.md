@@ -19,6 +19,8 @@
  * [Geo URI](https://en.wikipedia.org/wiki/Geo_URI_scheme)
  * [Geoforum](https://geoforum.nl/)
  * [OSGeo.nl](https://osgeo.nl/)
+ * [The National Burial Grounds Survey](https://www.churchofengland.org/resources/churchcare/churchcare-news/national-burial-grounds-survey)
+     * [Nationwide digital churchyard mapping project begins](https://www.churchofengland.org/media-and-news/press-releases/nationwide-digital-churchyard-mapping-project-begins)
 
 ## Literatuur
 
