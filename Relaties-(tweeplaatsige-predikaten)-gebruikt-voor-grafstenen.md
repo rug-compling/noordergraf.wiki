@@ -7,40 +7,40 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | <s>agt</s> | <s>agent</s>  | | | (komt alleen voor op `t00498`) -> vervalt |
 | apx | approximately | | | problematisch, zie https://github.com/rug-compling/noordergraf/issues/17 |
 | <s>att</s> | <s>attribute</s> | | | bijvoeglijk naamwoord (vervalt voorlopig) |
-| bef | before | :Role | :Role | voorafgaand aan een andere tijdelijkheid |
-| beg | begin | :Role | :Date | heeft eigenschap sinds datum |
+| bef | before | :Role | :Role | voorafgaand aan een andere tijdelijkheid (n:n) |
+| beg | begin | :Role | :Date | heeft eigenschap sinds datum (1:1) |
 | <s>dat</s> | <s>date</s> | |  | datum (komt maar 1 keer voor? t00713) |
-| dob | dateOfBirth | :Person | :Date | geboortedatum |
-| dod | dateOfDeath | :Person | :Date | datum van overlijden |
-| dur | duration | :Role | :Measure | tijdsduur |
-| end | end | :Rol | :Date | heeft eigenschap tot datum |
-| ent | entity | :Tomb | :Person | entiteit op een grafsteen <br> 1. iemand die hier begraven is <br> 2. iemand gerelateerd aan degene die hier begraven is |
-| hco | hisco | :Occupation | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) |
-| img | picture | | | een afbeelding (foto, tekening, reliëf) op de grafsteen |
+| dob | dateOfBirth | :Person | :Date | geboortedatum (1:1) |
+| dod | dateOfDeath | :Person | :Date | datum van overlijden (1:1) |
+| dur | duration | :Role | :Measure | tijdsduur (1:1) |
+| end | end | :Rol | :Date | heeft eigenschap tot datum (1:1) |
+| ent | entity | :Tomb | :Person | entiteit op een grafsteen <br> 1. iemand die hier begraven is <br> 2. iemand gerelateerd aan degene die hier begraven is (1:n) |
+| hco | hisco | :Occupation | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) (1:n) |
+| img | picture | | | een afbeelding (foto, tekening, reliëf) op de grafsteen (1:n) |
 | <s>lan</s> | <s>language</s> | | | vervalt |
 | lit | ? | | xsd:string | tekst, letterlijke omschrijving van een relatie, "ONZEN GELIEFDEN HERDER EN LERAAR" |
 | loc | location | | | plaats, anders dan `pob` en `pod` |
 | mem | member | | | 1. deel, lid <br> 2. (tijd)eenheid (bij een leeftijd) |
 |     | partOf | :Location | :Location | |
-| nam | proper name | :Class | xsd:string | naam van een persoon, plaats, organisatie<br> 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen |
-| num | number | | xsd:integer | aantal, bij symbolen |
-| occ | occupation | :Person | :Occupation | beroep, functie, positie |
+| nam | proper name | :Class | xsd:string | naam van een persoon, plaats, organisatie<br> 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen (1:n) |
+| <s>num</s> | <s>number</s> | | xsd:integer | aantal, bij symbolen (vervalt voorlopig) |
+| occ | occupation | :Person | :Occupation | beroep, functie, positie (1:n) |
 | op1 | operant 1 (?) | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 | op2 | operant 2 (?) | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 | ord | ordinal (?) | | xsd:integer | gebruikt voor nummer van bijbelvers of bijbelhoofdstuk, zie https://github.com/rug-compling/noordergraf/issues/14 |
-| org | organisation | :Occupation | :Organisation | organisatie, bedrijf, school, instelling |
-| pfx | prefix | :Person | xsd:string | voorvoegsel, voorafgaand aan een naam |
-| pob | placeOfBirth | :Person | :Location | geboorteplaats |
-| pod | placeOfDeath | :Person | :Location | plaats van overlijden |
+| org | organisation | :Occupation | :Organisation | organisatie, bedrijf, school, instelling (1:n) |
+| pfx | prefix | :Person | xsd:string | voorvoegsel, voorafgaand aan een naam (1:n)|
+| pob | placeOfBirth | :Person | :Location | geboorteplaats (1:1) |
+| pod | placeOfDeath | :Person | :Location | plaats van overlijden (1:1) |
 | prt | part | | | 1. deel van samengesteld symbool <br> 2. deel van bijbeltekst |
 | qua | quantity | :Measure | xsd:decimal | hoeveelheid |
 | quo | quote | | xsd:string | grafschrift |
 | ref | reference | :Tomb | | verwijzing naar bijbeltekst |
 | rol | role | :Person | :Role | een familierelatie, van subject naar type relatie |
-| sfx | suffix | :Person | xsd:string | toevoeging achter de naam |
+| sfx | suffix | :Person | xsd:string | toevoeging achter de naam (1:n) |
 | sub | sub (?) | | | 1. onderdeel van samengestelde waarde (bij `age`) <br> 2. i.p.v. `mem` bij groep als een aantal wordt genoemd |
 | <s>sup</s> | <s>supports</s> | | | eenmalig gebruik bij symbool, `pigeon.n.01 sup branch.n.02`, voor duif met tak in de snavel (vervalt voorlopig) |
-| sym | symbol | :Tomb | Getty Vocabulary |  |
+| sym | symbol | :Tomb | Getty Vocabulary | symbol that appears on a tombstone 1:n |
 | tgt | target | :Role | :Person | een familierelatie, van type relatie naar object |
 | thm | theme (?) | | | 1. nadere specificatie bij beroepsaanduiding <br> 2. verwijzing naar persoon op afbeelding |
 | ttl | title | :Person | xsd:string | 1. titel van een persoon <br> 2. titel van een functie |
