@@ -19,7 +19,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | img | picture |:Tomb | Getty Vobabularies | een afbeelding (foto, tekening, reliëf) op de grafsteen (1:n) |
 | <s>lan</s> | <s>language</s> | | | vervalt |
 | <s>lit</s> | <s>literal text</s> | | | tekst (vervalt) |
-| loc | location | | | plaats, anders dan `pob` en `pod` |
+| loc | location | :Occupation | :Location | plaats waar een beroep is uitgeoefend, an  (anders dan `pob` en `pod`) |
 | mem | member | | | 1. deel, lid <br> 2. (tijd)eenheid (bij een leeftijd) |
 |     | partOf | :Location | :Location | |
 | nam | proper name | :Class | xsd:string | naam van een persoon, plaats, organisatie<br> 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen (1:n) |
