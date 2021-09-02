@@ -2,8 +2,8 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 
 | afk | nieuwe naam | van | naar |gebruik |
 |----|----|----|----|----|
-| aft | after | :Role | :Role | volgend op een andere tijdelijkheid  |
-| age | age | :Person | :Measure | leeftijd bij overlijden |
+| aft | after | :Role | :Role | volgend op een andere tijdelijkheid (n:n) |
+| age | age | :Person | :Measure | leeftijd bij overlijden (1:1) |
 | <s>agt</s> | <s>agent</s>  | | | (komt alleen voor op `t00498`) -> vervalt |
 | apx | approximately | | | problematisch, zie https://github.com/rug-compling/noordergraf/issues/17 |
 | <s>att</s> | <s>attribute</s> | | | bijvoeglijk naamwoord (vervalt voorlopig) |
