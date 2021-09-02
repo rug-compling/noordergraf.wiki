@@ -51,6 +51,6 @@ Nieuwe predicaten gebruikt met turtle
 
 | naam | van | naar |gebruik |
 |----|----|----|----|
-| text | :Tomb | xsd:string | complete, letterlijke tekst van de grafsteen |
-| site | :Tomb | :Site | de begraafplaats |
-| image | :Tomb | :Photo | foto van de grafsteen |
+| text | :Tomb | xsd:string | getranscribeerde tekst op de grafsteen (1:n) |
+| site | :Tomb | :Site | de begraafplaats (meta-data) (n:1) |
+| image | :Tomb | :Photo | foto van de grafsteen (meta-data) (1:n) |
