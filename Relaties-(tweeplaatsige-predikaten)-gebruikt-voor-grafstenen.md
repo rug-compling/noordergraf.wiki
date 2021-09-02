@@ -22,7 +22,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | loc | location | | | plaats, anders dan `pob` en `pod` |
 | mem | member | | | 1. deel, lid <br> 2. (tijd)eenheid (bij een leeftijd) |
 |     | partOf | :Location | :Location | |
-| nam | proper name | :Entity | xsd:string | naam van een persoon, plaats, organisatie<br> 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen |
+| nam | proper name | :Class | xsd:string | naam van een persoon, plaats, organisatie<br> 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen |
 | num | number | | xsd:integer | aantal, bij symbolen |
 | occ | occupation | :Person | :Occupation | beroep, functie, positie |
 | op1 | operant 1 (?) | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
