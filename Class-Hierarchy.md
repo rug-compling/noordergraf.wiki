@@ -3,10 +3,6 @@
 
  * **Class**
      * *:name* → `xsd:string`
-     * **Entity**
-         * **Person**
-         * **Organisation**
-         * **Location**
      * **Person**
          * **Male**
          * **Female**
