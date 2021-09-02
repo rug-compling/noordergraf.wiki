@@ -18,7 +18,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | hco | hisco | :Occupation | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) (1:n) |
 | img | picture |:Tomb | Getty Vobabularies | een afbeelding (foto, tekening, reliëf) op de grafsteen (1:n) |
 | <s>lan</s> | <s>language</s> | | | vervalt |
-| <s>lit</s> | <s>literal text</s> | | | tekst, letterlijke omschrijving van een relatie, "ONZEN GELIEFDEN HERDER EN LERAAR" (obsolete) |
+| <s>lit</s> | <s>literal text</s> | | | tekst (vervalt) |
 | loc | location | | | plaats, anders dan `pob` en `pod` |
 | mem | member | | | 1. deel, lid <br> 2. (tijd)eenheid (bij een leeftijd) |
 |     | partOf | :Location | :Location | |
