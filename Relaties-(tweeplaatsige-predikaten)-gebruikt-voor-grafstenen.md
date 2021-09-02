@@ -42,7 +42,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | <s>sup</s> | <s>supports</s> | | | eenmalig gebruik bij symbool, `pigeon.n.01 sup branch.n.02`, voor duif met tak in de snavel (vervalt voorlopig) |
 | sym | symbol | :Tomb | Getty Vocabulary | symbol that appears on a tombstone 1:n |
 | tgt | target | :Role | :Person | een familierelatie, van type relatie naar object |
-| thm | theme (?) | | | 1. nadere specificatie bij beroepsaanduiding <br> 2. verwijzing naar persoon op afbeelding |
+| thm | theme | :Image | :Class | 1. nadere specificatie bij beroepsaanduiding <br> 2. verwijzing naar persoon op afbeelding |
 | ttl | title | :Person | xsd:string | 1. titel van een persoon <br> 2. titel van een functie |
 | txt | text | | xsd:string | 1. grafschrift (gelijk aan `quo`) <br> 2. citaat uit de bijbel <br> 3. genest in een `quo` |
 | uom | unit of measurement | :Measure | :Unit
