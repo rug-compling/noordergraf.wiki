@@ -8,7 +8,7 @@ Anchor.n.01  → Anchor
 Angel.n.01 → Angel
  * http://vocab.getty.edu/page/aat/300379004 Generic term for ministering spirits or divine messengers known in several theologies, forming an order of spiritual beings superior to man in power and intelligence. In Jewish, Christian, Islamic, and other theologies, the attendants and messengers of the Deity.
  * http://wordnet-rdf.princeton.edu/id/09562026-n spiritual being attendant upon God
- * https://www.w3.org/2006/03/wn/wn20/instances/synset-angel-noun-1.rdf spiritual being attendant upon God
+ * http://www.w3.org/2006/03/wn/wn20/instances/synset-angel-noun-1 spiritual being attendant upon God
 
 Ax.n.01
  *
