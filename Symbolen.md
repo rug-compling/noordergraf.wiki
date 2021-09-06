@@ -1,10 +1,10 @@
 Anchor.n.01  → Anchor
- * http://vocab.getty.edu/page/aat/300219429 Any of various devices dropped to the bottom of a body of water and designed to bury themselves there in order to restrict the movement of watercraft or other floating objects.
+ * http://vocab.getty.edu/aat/300219429 Any of various devices dropped to the bottom of a body of water and designed to bury themselves there in order to restrict the movement of watercraft or other floating objects.
  * http://wordnet-rdf.princeton.edu/id/02712226-n a mechanical device that prevents a vessel from moving
  * http://www.w3.org/2006/03/wn/wn20/instances/synset-anchor-noun-1 a mechanical device that prevents a vessel from moving
 
 Angel.n.01 → Angel
- * http://vocab.getty.edu/page/aat/300379004 Generic term for ministering spirits or divine messengers known in several theologies, forming an order of spiritual beings superior to man in power and intelligence. In Jewish, Christian, Islamic, and other theologies, the attendants and messengers of the Deity.
+ * http://vocab.getty.edu/aat/300379004 Generic term for ministering spirits or divine messengers known in several theologies, forming an order of spiritual beings superior to man in power and intelligence. In Jewish, Christian, Islamic, and other theologies, the attendants and messengers of the Deity.
  * http://wordnet-rdf.princeton.edu/id/09562026-n spiritual being attendant upon God
  * http://www.w3.org/2006/03/wn/wn20/instances/synset-angel-noun-1 spiritual being attendant upon God
 
@@ -20,20 +20,24 @@ Bike.n.02 → Motorcycle
 
 Bird.n.01
  *
+ * http://wordnet-rdf.princeton.edu/id/01505702-n warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings
  *
+
+Blazon.n.01 → CoatOfArms, Blazon
  *
-Blazon.n.01
+ * http://wordnet-rdf.princeton.edu/id/03062747-n the official symbols of a family, state, etc.
  *
- *
- *
+
 Boat.n.01
  *
+ * http://wordnet-rdf.princeton.edu/id/02861626-n a small vessel for travel on water
  *
- *
+
 Bone.n.01
  *
+ * http://wordnet-rdf.princeton.edu/id/05277400-n rigid connective tissue that makes up the skeleton of vertebrates
  *
- *
+
 Book.n.02
  *
  *
