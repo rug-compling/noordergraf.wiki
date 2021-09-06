@@ -115,7 +115,7 @@ Deer.n.01 → Deer
  * http://wordnet-rdf.princeton.edu/id/02432691-n distinguished from Bovidae by the male's having solid deciduous antlers
  *
 
-Eagle.n.01
+Eagle.n.01 → Eagle
  * http://vocab.getty.edu/aat/300250049 General term referring to several species in diverse genera of the family Accipitridae, that are not all closely related to each other, but having in common that they are large, powerful hunters, heavy-beaked, and have a fully feathered head and strong feet equipped with great curved talons.
  * http://wordnet-rdf.princeton.edu/id/01615935-n any of various large keen-sighted diurnal birds of prey noted for their broad wings and strong soaring flight
  *
@@ -210,7 +210,7 @@ Mountain.n.01 → Mountain
  * http://wordnet-rdf.princeton.edu/id/09382700-n a land mass that projects well above its surroundings; higher than a hill
  *
 
-Oak.n.01, Oak.n.02, Oak.n.03 (eikentak)
+Oak.n.01, Oak.n.02, Oak.n.03 (eikentak) → Oak
  * http://vocab.getty.edu/aat/300375060 Genus containing around 450 species of ornamental and timber trees and shrubs, found chiefly in north temperate regions and at high altitudes in the tropics.
  * http://wordnet-rdf.princeton.edu/id/12288763-n a deciduous tree of the genus Quercus; has acorns and lobed leaves
  *
@@ -230,7 +230,7 @@ Palm.n.04 → Frond
  * http://wordnet-rdf.princeton.edu/id/13175289-n compound leaf of a fern or palm or cycad
  *
 
-Pentagram.n.01
+Pentagram.n.01 → Pentagram
  * niet in getty
  * http://wordnet-rdf.princeton.edu/id/13904665-n a star with 5 points; formed by 5 straight lines between the vertices of a pentagon and enclosing another pentagon
  *
@@ -340,7 +340,7 @@ Staff.n.06 (notenbalk) → Staff (of Stave)
  * http://wordnet-rdf.princeton.edu/id/06874910-n (music) the system of five horizontal lines on which the musical notes are written
  *
 
-Star\_of\_david.n.01
+Star\_of\_david.n.01 → StarOfDavid
  * http://vocab.getty.edu/aat/300009813 Six-pointed stars composed of two equilateral triangles, one superimposed upside down on the other.
  * http://wordnet-rdf.princeton.edu/id/06895383-n a six-pointed star formed from two equilateral triangles; an emblem symbolizing Judaism
  *
