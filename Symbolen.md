@@ -73,18 +73,21 @@ Chrismon.n.01 → ChiRho
  * niet in Wordnet 3.1
  *
 
-Cocoon.n.01
+Cocoon.n.01 → Cocoon
  *
+ * http://wordnet-rdf.princeton.edu/id/02315396-n silky envelope spun by the larvae of many insects to protect pupas and by spiders to protect eggs
  *
+
+Column.n.01 → Column
  *
-Column.n.01
+ * http://wordnet-rdf.princeton.edu/id/03077981-n (architecture) a tall vertical cylindrical structure standing upright and used to support a structure
  *
+
+Compass.n.04 → BeamCompass
+ * http://vocab.getty.edu/aat/300022489 Instruments consisting of a long horizontal bar on which two movable heads slide, one of which carries a pencil, and the other a pin or tracer; used to draw large circles or arcs of circles as for full-scale working drawings, cask gauging, or carpentry work.
+ * http://wordnet-rdf.princeton.edu/id/03084637-n drafting instrument used for drawing circles
  *
- *
-Compass.n.04
- *
- *
- *
+
 Composite.n.01
  *
  *
