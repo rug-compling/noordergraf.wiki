@@ -400,7 +400,7 @@ Wheat.n.01 (tarwe-aar)
  * http://wordnet-rdf.princeton.edu/id/12162602-n annual or biennial grass having erect flower spikes and light brown grains
  *
 
-Willow.n.01 (231 resultaten: wilg, treurfilg?) → WillowTree
+Willow.n.01 (231 resultaten: wilg, treurwilg?) → WillowTree
  *
  * http://wordnet-rdf.princeton.edu/id/12745702-n any of numerous deciduous trees and shrubs of the genus Salix
  *
