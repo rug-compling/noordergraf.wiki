@@ -18,7 +18,7 @@ Bike.n.02 → Motorcycle
  * http://wordnet-rdf.princeton.edu/id/03796045-n a motor vehicle with two wheels and a strong frame
  * niet in wn20
 
-Bird.n.01
+Bird.n.01 → Bird
  *
  * http://wordnet-rdf.princeton.edu/id/01505702-n warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings
  *
@@ -28,44 +28,51 @@ Blazon.n.01 → CoatOfArms, Blazon
  * http://wordnet-rdf.princeton.edu/id/03062747-n the official symbols of a family, state, etc.
  *
 
-Boat.n.01
+Boat.n.01 → Boat
  *
  * http://wordnet-rdf.princeton.edu/id/02861626-n a small vessel for travel on water
  *
 
-Bone.n.01
+Bone.n.01 → Bone
  *
  * http://wordnet-rdf.princeton.edu/id/05277400-n rigid connective tissue that makes up the skeleton of vertebrates
  *
 
-Book.n.02
+Book.n.02 → Book
  *
+ * http://wordnet-rdf.princeton.edu/id/02873453-n physical objects consisting of a number of pages bound together
  *
+
+Branch.n.02 → Branch
  *
-Branch.n.02
+ * http://wordnet-rdf.princeton.edu/id/13184148-n a division of a stem, or secondary stem arising from the main stem of a plant
  *
+
+Butterfly.n.01 → Butterfly
  *
+ * http://wordnet-rdf.princeton.edu/id/02276911-n diurnal insect typically having a slender body with knobbed antennae and broad colorful wings
  *
-Butterfly.n.01
+
+Canoe.n.01 → Canoe
  *
+ * http://wordnet-rdf.princeton.edu/id/02954794-n small and light boat; pointed at both ends; propelled with a paddle
  *
+
+Car.n.01 → Car, Automobile
  *
-Canoe.n.01
+ * http://wordnet-rdf.princeton.edu/id/02961779-n a motor vehicle with four wheels; usually propelled by an internal combustion engine
  *
+
+Caterpillar.n.01 → Caterpillar
  *
+ * http://wordnet-rdf.princeton.edu/id/02311989-n a wormlike and often brightly colored and hairy or spiny larva of a butterfly or moth
  *
-Car.n.01
+
+Chrismon.n.01 → ChiRho
+ * http://vocab.getty.edu/aat/300310602 Forms appearing like the letter "P" crossed by the letter "X," actually the first two letters of the Greek word for "Christ," chi and rho, used to symbolize the name in Christian iconography.
+ * niet in Wordnet 3.1
  *
- *
- *
-Caterpillar.n.01
- *
- *
- *
-Chrismon.n.01
- *
- *
- *
+
 Cocoon.n.01
  *
  *
