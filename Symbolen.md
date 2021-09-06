@@ -1,5 +1,3 @@
-Aparte prefix voor symbolen? Bijvoorbeeld om onderscheid te maken tussen `:Female` en `sym:Female`.
-
 Anchor.n.01  → Anchor
  * http://vocab.getty.edu/page/aat/300219429 Any of various devices dropped to the bottom of a body of water and designed to bury themselves there in order to restrict the movement of watercraft or other floating objects.
  * http://wordnet-rdf.princeton.edu/id/02712226-n a mechanical device that prevents a vessel from moving
@@ -10,10 +8,11 @@ Angel.n.01 → Angel
  * http://wordnet-rdf.princeton.edu/id/09562026-n spiritual being attendant upon God
  * http://www.w3.org/2006/03/wn/wn20/instances/synset-angel-noun-1 spiritual being attendant upon God
 
-Ax.n.01
- *
- *
- *
+Ax.n.01 → Axe
+ * http://vocab.getty.edu/aat/300024664 
+ * http://wordnet-rdf.princeton.edu/id/02767049-n an edge tool with a heavy bladed head mounted across a handle
+ * http://www.w3.org/2006/03/wn/wn20/instances/synset-ax-noun-1 an edge tool with a heavy bladed head mounted across a handle
+
 Bike.n.02
  *
  *
