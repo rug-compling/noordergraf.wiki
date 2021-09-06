@@ -13,10 +13,11 @@ Ax.n.01 → Axe
  * http://wordnet-rdf.princeton.edu/id/02767049-n an edge tool with a heavy bladed head mounted across a handle
  * http://www.w3.org/2006/03/wn/wn20/instances/synset-ax-noun-1 an edge tool with a heavy bladed head mounted across a handle
 
-Bike.n.02
- *
- *
- *
+Bike.n.02 → Motorcycle
+ * http://vocab.getty.edu/aat/300212789
+ * http://wordnet-rdf.princeton.edu/id/03796045-n a motor vehicle with two wheels and a strong frame
+ * niet in wn20
+
 Bird.n.01
  *
  *
