@@ -1,0 +1,360 @@
+Aparte prefix voor symbolen? Bijvoorbeeld om onderscheid te maken tussen `:Female` en `sym:Female`.
+
+Anchor.n.01  → Anchor
+ * http://vocab.getty.edu/page/aat/300219429 Any of various devices dropped to the bottom of a body of water and designed to bury themselves there in order to restrict the movement of watercraft or other floating objects.
+ * http://wordnet-rdf.princeton.edu/id/02712226-n a mechanical device that prevents a vessel from moving
+ * http://www.w3.org/2006/03/wn/wn20/instances/synset-anchor-noun-1 a mechanical device that prevents a vessel from moving
+
+Angel.n.01 → Angel
+ * http://vocab.getty.edu/page/aat/300379004 Generic term for ministering spirits or divine messengers known in several theologies, forming an order of spiritual beings superior to man in power and intelligence. In Jewish, Christian, Islamic, and other theologies, the attendants and messengers of the Deity.
+ * http://wordnet-rdf.princeton.edu/id/09562026-n spiritual being attendant upon God
+ * https://www.w3.org/2006/03/wn/wn20/instances/synset-angel-noun-1.rdf spiritual being attendant upon God
+
+Ax.n.01
+ *
+ *
+ *
+Bike.n.02
+ *
+ *
+ *
+Bird.n.01
+ *
+ *
+ *
+Blazon.n.01
+ *
+ *
+ *
+Boat.n.01
+ *
+ *
+ *
+Bone.n.01
+ *
+ *
+ *
+Book.n.02
+ *
+ *
+ *
+Branch.n.02
+ *
+ *
+ *
+Butterfly.n.01
+ *
+ *
+ *
+Canoe.n.01
+ *
+ *
+ *
+Car.n.01
+ *
+ *
+ *
+Caterpillar.n.01
+ *
+ *
+ *
+Chrismon.n.01
+ *
+ *
+ *
+Cocoon.n.01
+ *
+ *
+ *
+Column.n.01
+ *
+ *
+ *
+Compass.n.04
+ *
+ *
+ *
+Composite.n.01
+ *
+ *
+ *
+Cow.n.01
+ *
+ *
+ *
+Cross.n.03
+ *
+ *
+ *
+Crow.n.02
+ *
+ *
+ *
+Dandelion.n.01
+ *
+ *
+ *
+Deer.n.01
+ *
+ *
+ *
+Eagle.n.01
+ *
+ *
+ *
+Entity.n.01
+ *
+ *
+ *
+Fakkel.n.01
+ *
+ *
+ *
+Female
+ *
+ *
+ *
+Flower.n.01
+ *
+ *
+ *
+Frond.n.01
+ *
+ *
+ *
+Frond.n.02
+ *
+ *
+ *
+Galleon.n.01
+ *
+ *
+ *
+Globe.n.03
+ *
+ *
+ *
+Gnome.n.01
+ *
+ *
+ *
+Hand.n.01
+ *
+ *
+ *
+Hat.n.01
+ *
+ *
+ *
+Heart.n.07
+ *
+ *
+ *
+Horse.n.01
+ *
+ *
+ *
+House.n.01
+ *
+ *
+ *
+Lion.n.01
+ *
+ *
+ *
+Male
+ *
+ *
+ *
+Man.n.01
+ *
+ *
+ *
+Moth.n.01
+ *
+ *
+ *
+Mountain.n.01
+ *
+ *
+ *
+Oak.n.01
+ *
+ *
+ *
+Oak.n.02
+ *
+ *
+ *
+Oak.n.03
+ *
+ *
+ *
+Organization.n.01
+ *
+ *
+ *
+Ouroboros.n.01
+ *
+ *
+ *
+Palm.n.04
+ *
+ *
+ *
+Pentagram.n.01
+ *
+ *
+ *
+Pigeon.n.01
+ *
+ *
+ *
+Pipe.n.01
+ *
+ *
+ *
+Plane.n.01
+ *
+ *
+ *
+Plough.n.01
+ *
+ *
+ *
+Pylon.n.02
+ *
+ *
+ *
+Ribbon.n.01
+ *
+ *
+ *
+Ribbon.n.02
+ *
+ *
+ *
+Ribbon.n.03
+ *
+ *
+ *
+Ring.n.03
+ *
+ *
+ *
+Rose.n.01
+ *
+ *
+ *
+Sailboat.n.01
+ *
+ *
+ *
+Sandglass.n.01
+ *
+ *
+ *
+Schaalvandeleviet.n.01
+ *
+ *
+ *
+Sculpture.n.01
+ *
+ *
+ *
+Scythe.n.01
+ *
+ *
+ *
+Seed.n.02
+ *
+ *
+ *
+Serpent.n.01
+ *
+ *
+ *
+Skull.n.01
+ *
+ *
+ *
+Snail.n.01
+ *
+ *
+ *
+Snake.n.01
+ *
+ *
+ *
+Snake.n.02
+ *
+ *
+ *
+Square.n.08
+ *
+ *
+ *
+Staff.n.06
+ *
+ *
+ *
+Star_of_david.n.01
+ *
+ *
+ *
+Sundial.n.01
+ *
+ *
+ *
+Swastika.n.01
+ *
+ *
+ *
+Sword.n.01
+ *
+ *
+ *
+Torch.n.01
+ *
+ *
+ *
+Treble_clef.n.01
+ *
+ *
+ *
+Tree.n.01
+ *
+ *
+ *
+Trombone.n.01
+ *
+ *
+ *
+Tuba.n.01
+ *
+ *
+ *
+Weeping_wllow.n.01
+ *
+ *
+ *
+Wheat.n.01
+ *
+ *
+ *
+Willow.n.01
+ *
+ *
+ *
+Wing.n.01
+ *
+ *
+ *
+Wren.n.02
+ *
+ *
+ *
+Yacht.n.01
+ *
+ *
+ *
