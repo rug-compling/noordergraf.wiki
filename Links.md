@@ -66,6 +66,7 @@
  * [About: persoon](https://dbpedia.org/ontology/Person)
  * [Linked Open Data | Nationaal Archief](https://www.nationaalarchief.nl/archiveren/kennisbank/linked-open-data)
  * [Extension for Biographical Ontology (BIO)](http://dati.cdec.it/lod/bio-ext/)
+ * [https://lov.linkeddata.es/dataset/lov](Linked Open Vocabularies) — Zoek waar termen worden gebruikt
 
 ## Databases
 
