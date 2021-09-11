@@ -304,6 +304,7 @@ Seed.n.02 (zaadpluim van paardebloem) → Seed
  * http://vocab.getty.edu/aat/300400469 The characteristic reproductive bodies of both angiosperms (flowering plants) and gymnosperms (conifers, cycads, and ginkgos) and the ovary that encloses it.
  * http://wordnet-rdf.princeton.edu/id/11704458-n a mature fertilized plant ovule consisting of an embryo and its food source and having a protective coat or testa
  *
+ * los zaadje, vliegend: https://thenounproject.com/term/flying-seed/3818083/
 
 Serpent.n.01 ([t00604](https://noordergraf.rug.nl/img/t00604.jpg)) → Ouroboros
  * niet in getty
