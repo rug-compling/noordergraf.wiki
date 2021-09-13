@@ -138,3 +138,36 @@ site:gr9722SNgroningen a :Site ;
   ] ;
   :nd "+53.1906+006.5938"^^ll: .
 ```
+
+## Grafsymbolen
+
+TODO
+
+Voorbeeld:
+
+```turtle
+symbol:Freemason a rdfs:Class ;
+  rdfs:subClassOf :Symbol ;
+  rdfs:comment "symbol of the Freemasons"@eng;
+  rdfs:comment "symbool van de vrijmetselarij"@nld ;
+  :image [
+    a :Photo ;
+    :file sym:Freemason.png ;
+    dc:creator "Olena Panasovska, UA" ,
+               <https://thenounproject.com/zzyzz/> ;
+    dc:license <https://creativecommons.org/licenses/by/4.0/>
+  ] ;
+  :part [
+    a rdfs:Class ;
+    rdfs:subClassOf :SymbolPart ;
+    rdfs:comment "drafting instrument used for drawing circles"@eng ;
+    rdfs:comment "passer"@nld ;
+    :wordnet pwnid:03084637-n
+  ] , [
+    a rdfs:Class ;
+    rdfs:subClassOf :SymbolPart ;
+    rdfs:comment "a hand tool consisting of two straight arms at right angles; used to construct or test right angles"@eng ;
+    rdfs:comment "winkelhaak"@nld ;
+    :wordnet pwnid:04298380-n
+  ] .
+```
