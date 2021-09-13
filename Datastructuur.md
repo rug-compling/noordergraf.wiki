@@ -6,6 +6,7 @@ Prefixen:
 
  * `<https://noordergraf.rug.nl/place/>` voor plaatsen (dorpen, steden, provincies...), bijvoorbeeld `Garnwerd2755726`
  * `<https://noordergraf.rug.nl/site/>` voor begraafplaatsen, bijvoorbeeld `gr9722SNgroningen`
+ * `<https://noordergraf.rug.nl/symbol/>` voor grafsymbolen, bijvoorbeeld `Freemason`
  * `<https://noordergraf.rug.nl/tomb/>` voor graven, bijvoorbeeld `t00013`
 
 Daarbij worden de volgende predicaten en types gebruikt:
@@ -14,25 +15,7 @@ Daarbij worden de volgende predicaten en types gebruikt:
 
 ## Lijst van gebruikte prefixen
 
-```turtle
-@prefix :       <https://noordergraf.rug.nl/ns#> .
-@prefix img:    <https://noordergraf.rug.nl/img/> .
-@prefix place:  <https://noordergraf.rug.nl/place/> .
-@prefix site:   <https://noordergraf.rug.nl/site/> .
-@prefix tomb:   <https://noordergraf.rug.nl/tomb/> .
-
-@prefix hisco:  <https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=> .
-
-@prefix ll: <http://franz.com/ns/allegrograph/5.0/geo/nd#_lat_la_-9.+1_+9.+1_+1.-4_+1.-3_lon_lo_-1.8+2_+1.8+2_+1.-4> .
-
-@prefix dc:     <http://purl.org/dc/terms/> .
-@prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .
-@prefix gn:     <http://www.geonames.org/ontology#> .
-@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <https://schema.org/> .
-@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
-```
+zie: https://github.com/rug-compling/noordergraf/blob/master/data/prefix.ttl
 
 ## Graven
 
