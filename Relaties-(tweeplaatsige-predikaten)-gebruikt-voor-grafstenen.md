@@ -45,7 +45,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | tgt | target | :Role | :Person | een familierelatie, van type relatie naar object |
 | thm | theme | :Image | :Class | 1. nadere specificatie bij beroepsaanduiding <br> 2. verwijzing naar persoon op afbeelding |
 | ttl | title | :Person | xsd:string | 1. titel van een persoon <br> 2. titel van een functie |
-| txt | text | :Tomb | xsd:string | 1. grafschrift (gelijk aan `quo`) <br> 2. citaat uit de bijbel <br> 3. genest in een `quo` |
+| txt | text | :Tomb | xsd:string | 1. grafschrift (gelijk aan `quo`) <br> <s>2. citaat uit de bijbel</s> <br> <s>3. genest in een `quo`</s> |
 | uom | unit <s>of measurement</s> | :Measure | :Unit
 
 Nieuwe predicaten gebruikt met turtle
