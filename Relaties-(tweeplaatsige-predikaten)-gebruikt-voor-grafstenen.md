@@ -28,7 +28,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | <s>op1</s> | <s>operant 1 (?)</s> | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 | <s>op2</s> | <s>operant 2 (?)</s> | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 |     | operator | :Measure | :Operator | |
-| **ord** | ordinal (?) | | xsd:integer | gebruikt voor nummer van bijbelvers of bijbelhoofdstuk, zie https://github.com/rug-compling/noordergraf/issues/14 |
+| <s>ord</s> | <s>ordinal</s> | | xsd:integer | gebruikt voor nummer van bijbelvers of bijbelhoofdstuk, zie https://github.com/rug-compling/noordergraf/issues/14 |
 | org | organisation | :Occupation | :Organisation | organisatie, bedrijf, school, instelling (1:n) |
 | pfx | prefix | :Person | xsd:string | voorvoegsel, voorafgaand aan een naam (1:n)|
 | pob | placeOfBirth | :Person | :Location | geboorteplaats (1:1) |
