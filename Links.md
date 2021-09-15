@@ -41,6 +41,7 @@
  * [schema.org](https://schema.org/)
  * [WordNet](https://wordnet.princeton.edu/)
      * [WordNet-RDF](http://wordnet-rdf.princeton.edu/)
+ * [Universal Wordnet (UWN)](http://wordnets.org/)
  * [Getty Vocabularies](https://www.getty.edu/research/tools/vocabularies/)
  * [Noun Project: Free Icons & Stock Photos for Everything](https://thenounproject.com/)
  * [geonames](http://www.geonames.org/)
