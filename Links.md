@@ -26,6 +26,7 @@
 
  * [Your Guide to Cemetery Research](https://www.amazon.com/Cemetery-Research-Sharon-DeBartolo-Carmack/dp/1558705899)
  * [Canon van het Nederlands funerair erfgoed](https://www.dodenakkers.nl/webshop/canon-van-het-nederlands-funerair-erfgoed.html)
+ * [English WordNet 2020: Improving and Extending a WordNet for English using an Open-Source Methodology](https://aclanthology.org/2020.mmw-1.3/)
 
 ## Data-formaten
 
