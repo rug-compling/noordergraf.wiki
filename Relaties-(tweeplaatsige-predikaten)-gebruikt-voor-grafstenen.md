@@ -35,7 +35,8 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | pod | placeOfDeath | :Person | :Location | plaats van overlijden (1:1) |
 | <s>prt</s> | <s>part</s> | | | 1. deel van samengesteld symbool <br> 2. deel van bijbeltekst  --> vervalt |
 | qua | quantity | :Measure | xsd:decimal | hoeveelheid |
-| **quo** | quote | | xsd:string | grafschrift |
+| **quo** | quote | :Quote | xsd:string | grafschrift |
+|         | quotation | :Tomb | :Quote | 
 | **ref** | reference | :Tomb | | verwijzing naar bijbeltekst |
 | rol | role | :Person | :Role | een familierelatie, van subject naar type relatie |
 | sfx | suffix | :Person | xsd:string | toevoeging achter de naam (1:n) |
