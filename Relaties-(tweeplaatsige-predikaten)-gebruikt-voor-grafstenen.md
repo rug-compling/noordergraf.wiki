@@ -39,7 +39,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | **ref** | reference | :Tomb | | verwijzing naar bijbeltekst |
 | rol | role | :Person | :Role | een familierelatie, van subject naar type relatie |
 | sfx | suffix | :Person | xsd:string | toevoeging achter de naam (1:n) |
-| sub | sub (?) | | | 1. onderdeel van samengestelde waarde (bij `age`) <br> 2. i.p.v. `mem` bij groep als een aantal wordt genoemd |
+| sub | sub (?) | | | <s>1. onderdeel van samengestelde waarde (bij `age`),</s> zie issue #31 <br> 2. i.p.v. `mem` bij groep als een aantal wordt genoemd |
 | <s>sup</s> | <s>supports</s> | | | eenmalig gebruik bij symbool, `pigeon.n.01 sup branch.n.02`, voor duif met tak in de snavel (vervalt voorlopig) |
 | sym | symbol | :Tomb | Getty Vocabulary | symbol that appears on a tombstone 1:n |
 | tgt | target | :Role | :Person | een familierelatie, van type relatie naar object |
