@@ -5,12 +5,14 @@
      * *:text* → `xsd:string`
      * *:period* → `:Period`
      * **Period**
-         * *:duration* → [xsd:duration](https://www.w3.org/TR/xmlschema11-2/#duration)
+         * *:duration* → `xsd:duration`
          * **Age**
      * **Person**
          * *:age* → `:Age`
 
 ## Formaat van duration
+
+Zie https://www.w3.org/TR/xmlschema11-2/#duration-lexical-space
 
 Voorloopnullen zorgen ervoor dat alfabetisch op duration gesorteerd kan worden
 
