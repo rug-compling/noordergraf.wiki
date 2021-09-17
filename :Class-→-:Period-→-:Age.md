@@ -27,6 +27,8 @@ https://www.w3.org/TR/xmlschema11-2/#duration-facets
     pattern: P[0-9][0-9][0-9]Y([0-9][0-9]M([0-9][0-9]D)?)?
     ordered: total (?)
 
+Eigenlijk zou dit alles niet nodig moeten zijn. Volgens de definite zou `xsd:duration` intern vertaald moeten worden naar een tuple: maanden (integer) en seconden (float). Maar het lijkt er op dat AllegroGraph dit niet doet. Sorteren op `xsd:duration` gaat niet goed in AllegroGraph.
+
 ## Voorbeelden
 
 ### Iets van een bepaalde duur
