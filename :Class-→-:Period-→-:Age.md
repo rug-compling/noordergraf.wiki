@@ -5,7 +5,7 @@
      * *:text* → `xsd:string`
      * *:period* → `:Period`
      * **Period**
-         * *:duration* → [xsd:duration](http://www.w3.org/2001/XMLSchema#duration)
+         * *:duration* → [xsd:duration](https://www.w3.org/TR/xmlschema11-2/#duration)
          * **Age**
      * **Person**
          * *:age* → `:Age`
