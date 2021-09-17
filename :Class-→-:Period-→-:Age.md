@@ -1,0 +1,50 @@
+
+## Klassehiërarchie
+
+ * **Class**
+     * *:text* → `xsd:string`
+     * *:period* → `:Period`
+     * **Period**
+         * *:duration* → `xsd:duration`
+         * **Age**
+     * **Person**
+         * *:age* → `:Age`
+
+## Formaat van duration
+
+Voorloopnullen zorgen ervoor dat alfabetisch op duration gesorteerd kan worden
+
+| xsd:duration | aangepast   |
+| ------------ | ----------- |
+| P52Y6M       | P052Y06M    |
+| P3D          | P000Y00M03D |
+
+## Voorbeelden
+
+### Iets van een bepaalde duur
+
+```turtle
+:period [
+  a :Period ;
+  :duration "P052Y06M"^^xsd:duration ;
+  :text "52½ Jaren"
+] 
+```
+
+### Een leeftijd
+
+```turtle
+:age [
+  a :Age ;
+  :duration "P036Y"^^xsd:duration ;
+  :text "ruim 36 jaar"
+]
+```
+
+```turtle
+:age [
+  a :Age ;
+  :duration "P000Y00M03D"^^xsd:duration ;
+  :text "slechts 3 dagen oud"
+]
+```
