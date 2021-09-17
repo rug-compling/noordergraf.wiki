@@ -21,6 +21,12 @@ Voorloopnullen zorgen ervoor dat alfabetisch op duration gesorteerd kan worden
 | P52Y6M       | P052Y06M    |
 | P3D          | P000Y00M03D |
 
+Het is mogelijk een eigen datatype af te leiden van `xsd:duration` waar het patroon met voorloopnullen wordt vereist. Zie
+https://www.w3.org/TR/xmlschema11-2/#duration-facets
+
+    pattern: P[0-9][0-9][0-9]Y([0-9][0-9]M([0-9][0-9]D)?)?
+    ordered: total (?)
+
 ## Voorbeelden
 
 ### Iets van een bepaalde duur
