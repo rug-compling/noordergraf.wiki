@@ -4,12 +4,12 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 |----|----|----|----|----|
 | aft | ✔ after | :Role | :Role | volgend op een andere tijdelijkheid (n:n) |
 | age | age | :Person | :Measure | leeftijd bij overlijden (n:1) |
-| <s>agt</s> | <s>agent</s>  | | | (komt alleen voor op `t00498`) -> vervalt |
+| <s>agt</s> | <s>agent</s>  | | | (komt alleen voor op `t00498`) -> vervalt <br> zie https://github.com/rug-compling/noordergraf/issues/34 |
 | <s>apx</s> | <s>approximately</s> | | | problematisch, zie https://github.com/rug-compling/noordergraf/issues/17 -> vervalt |
 | <s>att</s> | <s>attribute</s> | | | bijvoeglijk naamwoord (vervalt voorlopig) |
 | bef | ✔ before | :Role | :Role | voorafgaand aan een andere tijdelijkheid (n:n) |
 | beg | ✔ begin | :Role | :Date | heeft eigenschap sinds datum (1:1) |
-| <s>dat</s> | <s>date</s> | |  | datum (komt maar 1 keer voor? t00713) |
+| <s>dat</s> | <s>date</s> | |  | datum (komt maar 1 keer voor? t00713) <br> https://github.com/rug-compling/noordergraf/issues/34 |
 | dob | ✔ dateOfBirth | :Person | :Date | geboortedatum (1:1) |
 | dod | ✔ dateOfDeath | :Person | :Date | datum van overlijden (1:1) |
 | dur | duration | :Role | :Measure | tijdsduur (1:1) |
