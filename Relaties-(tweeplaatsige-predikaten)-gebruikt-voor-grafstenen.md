@@ -6,7 +6,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | age | age | :Person | :Measure | leeftijd bij overlijden (n:1) |
 | <s>agt</s> | <s>agent</s>  | | | (komt alleen voor op `t00498`) -> vervalt <br> zie: https://github.com/rug-compling/noordergraf/issues/34 |
 | <s>apx</s> | ✔ <s>approximately</s> | | | problematisch, zie https://github.com/rug-compling/noordergraf/issues/17 -> vervalt |
-| <s>att</s> | <s>attribute</s> | | | bijvoeglijk naamwoord (vervalt voorlopig) |
+| <s>att</s> | ✔ <s>attribute</s> | | | bijvoeglijk naamwoord (vervalt voorlopig) |
 | bef | ✔ before | :Role | :Role | voorafgaand aan een andere tijdelijkheid (n:n) |
 | beg | ✔ begin | :Role | :Date | heeft eigenschap sinds datum (1:1) |
 | <s>dat</s> | <s>date</s> | |  | datum (komt maar 1 keer voor? t00713) <br> zie: https://github.com/rug-compling/noordergraf/issues/34 |
