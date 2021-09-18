@@ -2,12 +2,12 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 
 | afk | nieuwe naam | van | naar |gebruik |
 |----|----|----|----|----|
-| aft | after | :Role | :Role | volgend op een andere tijdelijkheid (n:n) |
+| aft | ✔ after | :Role | :Role | volgend op een andere tijdelijkheid (n:n) |
 | age | age | :Person | :Measure | leeftijd bij overlijden (n:1) |
 | <s>agt</s> | <s>agent</s>  | | | (komt alleen voor op `t00498`) -> vervalt |
 | <s>apx</s> | <s>approximately</s> | | | problematisch, zie https://github.com/rug-compling/noordergraf/issues/17 -> vervalt |
 | <s>att</s> | <s>attribute</s> | | | bijvoeglijk naamwoord (vervalt voorlopig) |
-| bef | before | :Role | :Role | voorafgaand aan een andere tijdelijkheid (n:n) |
+| bef | ✔ before | :Role | :Role | voorafgaand aan een andere tijdelijkheid (n:n) |
 | beg | begin | :Role | :Date | heeft eigenschap sinds datum (1:1) |
 | <s>dat</s> | <s>date</s> | |  | datum (komt maar 1 keer voor? t00713) |
 | dob | ✔ dateOfBirth | :Person | :Date | geboortedatum (1:1) |
