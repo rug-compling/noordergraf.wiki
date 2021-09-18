@@ -10,8 +10,8 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | bef | before | :Role | :Role | voorafgaand aan een andere tijdelijkheid (n:n) |
 | beg | begin | :Role | :Date | heeft eigenschap sinds datum (1:1) |
 | <s>dat</s> | <s>date</s> | |  | datum (komt maar 1 keer voor? t00713) |
-| dob | dateOfBirth | :Person | :Date | geboortedatum (1:1) |
-| dod | dateOfDeath | :Person | :Date | datum van overlijden (1:1) |
+| dob | ✔ dateOfBirth | :Person | :Date | geboortedatum (1:1) |
+| dod | ✔ dateOfDeath | :Person | :Date | datum van overlijden (1:1) |
 | dur | duration | :Role | :Measure | tijdsduur (1:1) |
 | end | end | :Role | :Date | heeft eigenschap tot datum (1:1) |
 | ent | entity | :Tomb | :Person | entiteit op een grafsteen <br> 1. iemand die hier begraven is <br> 2. iemand gerelateerd aan degene die hier begraven is (1:n) |
@@ -31,8 +31,8 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | <s>ord</s> | <s>ordinal</s> | | xsd:integer | gebruikt voor nummer van bijbelvers of bijbelhoofdstuk, zie https://github.com/rug-compling/noordergraf/issues/14 |
 | org | organisation | :Occupation | :Organisation | organisatie, bedrijf, school, instelling (1:n) |
 | pfx | prefix | :Person | xsd:string | voorvoegsel, voorafgaand aan een naam (1:n)|
-| pob | placeOfBirth | :Person | :Location | geboorteplaats (1:1) |
-| pod | placeOfDeath | :Person | :Location | plaats van overlijden (1:1) |
+| pob | ✔ placeOfBirth | :Person | :Location | geboorteplaats (1:1) |
+| pod | ✔ placeOfDeath | :Person | :Location | plaats van overlijden (1:1) |
 | <s>prt</s> | <s>part</s> | | | 1. deel van samengesteld symbool <br> 2. deel van bijbeltekst  --> vervalt |
 | qua | quantity | :Measure | xsd:decimal | hoeveelheid |
 | quo | quote | :Quote | xsd:string | grafschrift |
