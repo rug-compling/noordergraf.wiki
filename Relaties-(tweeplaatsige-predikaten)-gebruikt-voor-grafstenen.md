@@ -23,7 +23,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | mem | member | :Group | :Person | 1. lid van een groep <br> <s>2. (tijd)eenheid (bij een leeftijd)</s> |
 | mem-of    | ✔ partOf | :Location | :Location | |
 | nam | proper name | :Class | xsd:string | naam van een persoon, plaats, organisatie<br> 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen (1:n) |
-| <s>num</s> | <s>number</s> | | xsd:integer | aantal, bij symbolen (vervalt voorlopig) |
+| <s>num</s> | ✔ <s>number</s> | | xsd:integer | aantal, bij symbolen (vervalt voorlopig) |
 | occ | occupation | :Person | :Occupation | beroep, functie, positie (1:n) |
 | <s>op1</s> | <s>operant 1 (?)</s> | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 | <s>op2</s> | <s>operant 2 (?)</s> | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
