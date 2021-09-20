@@ -55,3 +55,96 @@ Nieuwe predicaten gebruikt met turtle
 | text | :Tomb | xsd:string | getranscribeerde tekst op de grafsteen (1:n) |
 | site | :Tomb | :Site | de begraafplaats (meta-data) (n:1) |
 | image | :Tomb | :Photo | foto van de grafsteen (meta-data) (1:n) |
+
+## Opmerkingen
+
+### age
+
+Zie https://github.com/rug-compling/noordergraf/wiki/:Class-%E2%86%92-:Period-%E2%86%92-:Age
+
+### agt, dat
+
+Zie https://github.com/rug-compling/noordergraf/issues/34
+
+### dur
+
+Zie https://github.com/rug-compling/noordergraf/wiki/:Class-%E2%86%92-:Period-%E2%86%92-:Age
+
+### ent
+
+Voorstel:
+
+ * `person` wanneer het gaat om iemand die bij naam genoemd wordt op de grafsteen
+ * overige gevallen anders noemen of weglaten, zie https://github.com/rug-compling/noordergraf/issues/33
+
+### hco
+
+`hisco` staat op de verkeerde plaats. Bij `occupation` geef je een beroep dat op een andere plaats nog gedefinieerd moet worden. Daar bij die definitie zou `hisco` moeten worden toegevoegd. Net zoals we aparte vocabulaires (met een eigen prefix) hebben voor begraafplaatsen, plaatsen en symbolen, hebben we ook een apart vocabulaire nodig voor beroepen.
+
+### img
+
+Hernoemd naar `picture`, maar hoe ziet de definitie van zo'n picture er uit?
+
+### loc
+
+Er zijn nog wat aparte gevallen van `loc` over die ik niet hernoemd heb naar `location` omdat ze geen relatie van Occupation naar Location zijn. Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:loc%20/%20a%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
+
+### mem
+
+Nog niet naar gekeken.
+
+### nam
+
+Nog niet naar gekeken. Heeft verschillende betekenissen.
+
+### operator
+
+Van Measure naar Operator, maar gebruiken we dit nog ergens?
+
+### ord, prt
+
+Zie https://github.com/rug-compling/noordergraf/wiki/:Tomb-%E2%86%92-:Quote
+
+### qua
+
+Nog niet naar gekeken. Vervalt?
+
+## quo, ref
+
+Zie https://github.com/rug-compling/noordergraf/wiki/:Tomb-%E2%86%92-:Quote
+
+## rol
+
+Nog niet naar gekeken. Hier was toch iets speciaals mee?
+
+## sub
+
+Weg? Zie ook https://github.com/rug-compling/noordergraf/issues/33
+
+## sup
+
+Nog niet naar gekeken. Je kunt samengestelde symbolen ook als eenheid opnemen, zoals passer en winkelhaak.
+
+## sym
+
+Zie https://github.com/rug-compling/noordergraf/issues/29
+
+## tgt
+
+Nog niet naar gekeken.
+
+## thm
+
+Nog niet naar gekeken, maar het zijn niet alleen verwijzingen naar persoon op afbeelding. Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:thm%20/%20a%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
+
+## ttl
+
+Nog niet naar gekeken. Verschillende toepassingen. Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:ttl%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
+
+## txt
+
+Alles omzetten in quote? Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:txt%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
+
+## uom
+
+Komt niet voor.
