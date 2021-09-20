@@ -81,6 +81,8 @@ Voorstel:
 
 `hisco` staat op de verkeerde plaats. Bij `occupation` geef je een beroep dat op een andere plaats nog gedefinieerd moet worden. Daar bij die definitie zou `hisco` moeten worden toegevoegd. Net zoals we aparte vocabulaires (met een eigen prefix) hebben voor begraafplaatsen, plaatsen en symbolen, hebben we ook een apart vocabulaire nodig voor beroepen.
 
+Zie https://github.com/rug-compling/noordergraf/issues/27
+
 ### img
 
 Hernoemd naar `picture`, maar hoe ziet de definitie van zo'n picture er uit?
