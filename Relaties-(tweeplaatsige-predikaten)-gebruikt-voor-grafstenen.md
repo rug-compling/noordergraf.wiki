@@ -133,7 +133,14 @@ Zie https://github.com/rug-compling/noordergraf/issues/29
 
 ## tgt
 
-Nog niet naar gekeken.
+Nog niet gedaan. mogelijke probleemgevallen:
+
+ * https://noordergraf.rug.nl/tomb/t00021
+ * https://noordergraf.rug.nl/tomb/t00431
+ * https://noordergraf.rug.nl/tomb/t00704
+ * https://noordergraf.rug.nl/tomb/t00720
+ * https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:tgt%20/%20a%20:People.n.01%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
+ * https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:tgt%20/%20a%20:Tomb%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
 
 ## thm
 
