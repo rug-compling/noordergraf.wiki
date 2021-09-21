@@ -133,7 +133,7 @@ Zie https://github.com/rug-compling/noordergraf/issues/29
 
 ## tgt
 
-Nog niet gedaan. mogelijke probleemgevallen:
+Nog niet gedaan. Mogelijke probleemgevallen:
 
  * https://noordergraf.rug.nl/tomb/t00021
  * https://noordergraf.rug.nl/tomb/t00431
