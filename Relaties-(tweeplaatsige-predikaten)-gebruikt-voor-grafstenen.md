@@ -116,7 +116,7 @@ Nog niet naar gekeken. Vervalt?
 Zie https://github.com/rug-compling/noordergraf/wiki/:Tomb-%E2%86%92-:Quote
 
 En elke quote die niet direct onder Tomb valt zou verplaatst moeten worden, toch? 
-Zoals [deze](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?a%20?b%20%7B%0A%20%20?a%20a%20?type%20.%0A%20%20?a%20:quo%20?b%20.%0A%20%20FILTER%20(%20?type%20!=%20:Tomb%20)%0A%7D).
+Zoals [deze](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20a%20?type%20.%0A%20%20%20%20?a%20:quo%20?b%20.%0A%20%20%20%20FILTER%20(%20?type%20!=%20:Tomb%20)%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
 
 ## rol
 
