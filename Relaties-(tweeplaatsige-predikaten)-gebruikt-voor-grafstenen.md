@@ -95,6 +95,8 @@ Er zijn nog wat aparte gevallen van `loc` over die ik niet hernoemd heb naar `lo
 
 Nog niet naar gekeken.
 
+Soms is `:mem` van Tomb naar Tomb, zoals [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?a%20%7B%0A%20%20?a%20a%20:Tomb%20.%0A%20%20?a%20:mem%20/%20a%20:Tomb%20.%0A%7D%20ORDER%20BY%20?a).
+
 ### nam
 
 Nog niet naar gekeken. Heeft verschillende betekenissen.
