@@ -111,30 +111,30 @@ Zie https://github.com/rug-compling/noordergraf/wiki/:Tomb-%E2%86%92-:Quote
 
 Nog niet naar gekeken. Vervalt?
 
-## quo, ref
+### quo, ref
 
 Zie https://github.com/rug-compling/noordergraf/wiki/:Tomb-%E2%86%92-:Quote
 
 En elke quote die niet direct onder Tomb valt zou verplaatst moeten worden, toch? 
 Zoals [deze](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20a%20?type%20.%0A%20%20%20%20?a%20:quo%20?b%20.%0A%20%20%20%20FILTER%20(%20?type%20!=%20:Tomb%20)%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
 
-## rol
+### rol
 
 Nog niet naar gekeken. Hier was toch iets speciaals mee?
 
-## sub
+### sub
 
 Weg? Zie ook https://github.com/rug-compling/noordergraf/issues/33
 
-## sup
+### sup
 
 Nog niet naar gekeken. Je kunt samengestelde symbolen ook als eenheid opnemen, zoals passer en winkelhaak.
 
-## sym
+### sym
 
 Zie https://github.com/rug-compling/noordergraf/issues/29
 
-## tgt
+### tgt
 
 Nog niet gedaan. Mogelijke probleemgevallen:
 
@@ -145,18 +145,18 @@ Nog niet gedaan. Mogelijke probleemgevallen:
  * https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:tgt%20/%20a%20:People.n.01%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
  * https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:tgt%20/%20a%20:Tomb%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
 
-## thm
+### thm
 
 Nog niet naar gekeken, maar het zijn niet alleen verwijzingen naar persoon op afbeelding. Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:thm%20/%20a%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
 
-## ttl
+### ttl
 
 Nog niet naar gekeken. Verschillende toepassingen. Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:ttl%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
 
-## txt
+### txt
 
 Alles omzetten in quote? Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:txt%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
 
-## uom
+### uom
 
 Komt niet voor.
