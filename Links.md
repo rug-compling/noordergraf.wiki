@@ -74,6 +74,12 @@
  * [Extension for Biographical Ontology (BIO)](http://dati.cdec.it/lod/bio-ext/)
  * [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov) — Zoek waar termen worden gebruikt
 
+## Validatie
+
+ * [Inleiding over het verschil tussen OWL en SHACL](https://spinrdf.org/shacl-and-owl.html)
+ * [SHACL](https://www.w3.org/TR/shacl/)
+ * [Handleiding validatie van RDF met SHACL](https://www.itb.ec.europa.eu/docs/guides/latest/validatingRDF/)
+
 ## Databases
 
  * zoektaal: [SPARQL](https://www.w3.org/TR/sparql11-query/)
