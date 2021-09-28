@@ -17,10 +17,10 @@ De vraag hierbij is welke standaarden we gebruiken: basic rdf + rdfs, skos, owl,
  * Website voor zoeken en bladeren
  * Sparql via webinterface, API, documentatie
 
-## Invoer foto's en metadata door gebruikers
+## Webinterface voor invoer foto's en metadata door vrijwilligers
 
 ## Automatische verwerking van foto's en metadata
 
-## Correctie van data door vrijwilligers
+## Webinterface voor correctie van data door vrijwilligers
 
 ## Samenwerking met gelijksoortige websites
