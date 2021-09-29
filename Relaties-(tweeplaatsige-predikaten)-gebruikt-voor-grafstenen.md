@@ -9,6 +9,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | <s>att</s> | ✔ <s>attribute</s> | | | bijvoeglijk naamwoord (vervalt voorlopig) |
 | bef | ✔ before | :Role | :Role | voorafgaand aan een andere tijdelijkheid (n:n) |
 | beg | ✔ begin | :Role | :Date | heeft eigenschap sinds datum (1:1) |
+|     | creator | :Tomb | :Form | zie https://github.com/rug-compling/noordergraf/issues/39 |
 | <s>dat</s> | <s>date</s> | |  | datum (komt maar 1 keer voor? t00713) <br> zie: https://github.com/rug-compling/noordergraf/issues/34 |
 | dob | ✔ dateOfBirth | :Person | :Date | geboortedatum (1:1) |
 | dod | ✔ dateOfDeath | :Person | :Date | datum van overlijden (1:1) |
@@ -75,6 +76,7 @@ Zie https://github.com/rug-compling/noordergraf/wiki/:Class-%E2%86%92-:Period-%E
 Voorstel:
 
  * `person` wanneer het gaat om iemand die bij naam genoemd wordt op de grafsteen
+ * `creator`, zie https://github.com/rug-compling/noordergraf/issues/39
  * overige gevallen anders noemen of weglaten, zie https://github.com/rug-compling/noordergraf/issues/33
 
 ### hco
