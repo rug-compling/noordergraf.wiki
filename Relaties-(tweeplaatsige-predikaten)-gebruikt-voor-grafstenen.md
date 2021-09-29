@@ -76,8 +76,9 @@ Zie https://github.com/rug-compling/noordergraf/wiki/:Class-%E2%86%92-:Period-%E
 Voorstel:
 
  * `person` wanneer het gaat om iemand die bij naam genoemd wordt op de grafsteen
- * `creator`, zie https://github.com/rug-compling/noordergraf/issues/39
  * `people` wanneer het gaat om een groep die niet weggelaten kan worden, en de leden van de groep worden niet apart genoemd, zoals op [t00021](https://noordergraf.rug.nl/tomb/t00021) (personeel bij de NS)
+ * `family`, als `people` voor mensen die tot dezelfde familie behoren
+ * `creator`, zie https://github.com/rug-compling/noordergraf/issues/39
  * overige gevallen anders noemen of weglaten, zie https://github.com/rug-compling/noordergraf/issues/33
 
 ### hco
