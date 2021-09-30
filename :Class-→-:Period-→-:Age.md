@@ -58,3 +58,8 @@ Eigenlijk zou dit alles niet nodig moeten zijn. Volgens de definite zou `xsd:dur
   :text "slechts 3 dagen oud"
 ]
 ```
+
+Toevoegingen zoals *ruim* en *bijna* zouden we kunnen coderen in de duur:
+
+ * "ruim 36 jaar" → P36Y2M
+ * "bijna 60 jaar" → P59Y10M
