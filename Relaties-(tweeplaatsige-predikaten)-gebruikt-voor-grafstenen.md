@@ -73,6 +73,15 @@ Voorstel:
  * `creator`, zie https://github.com/rug-compling/noordergraf/issues/39
  * overige gevallen anders noemen of weglaten, zie https://github.com/rug-compling/noordergraf/issues/33
 
+Gedaan: bij `Person`, `Male`, `Female`: `ent` → `person`
+
+Blijft over: `Child.n.02` (2), `Family.n.04` (21), `Group.n.01` (139), `Neikommeling.n.01` (1), `People.n.01` (1), `Personnel.n.01` (1)
+
+Zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20:ent%20/%20a%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g)
+
+
+
+
 ### hco
 
 `hisco` staat op de verkeerde plaats. Bij `occupation` geef je een beroep dat op een andere plaats nog gedefinieerd moet worden. Daar bij die definitie zou `hisco` moeten worden toegevoegd. Net zoals we aparte vocabulaires (met een eigen prefix) hebben voor begraafplaatsen, plaatsen en symbolen, hebben we ook een apart vocabulaire nodig voor beroepen.
