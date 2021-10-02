@@ -158,7 +158,13 @@ Nog niet naar gekeken, maar het zijn niet alleen verwijzingen naar persoon op af
 
 ### ttl
 
-Nog niet naar gekeken. Verschillende toepassingen. Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:ttl%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
+Verschillende toepassingen. Zie [lijst](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:ttl%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g)
+
+ * [t00000](https://noordergraf.rug.nl/tomb/t00000)
+ * [t00430](https://noordergraf.rug.nl/tomb/t00430) (aangepast)
+ * [t00891](https://noordergraf.rug.nl/tomb/t00891) (aangepast)
+ * [t00896](https://noordergraf.rug.nl/tomb/t00896)
+ * [t00936](https://noordergraf.rug.nl/tomb/t00936)
 
 ### txt
 
