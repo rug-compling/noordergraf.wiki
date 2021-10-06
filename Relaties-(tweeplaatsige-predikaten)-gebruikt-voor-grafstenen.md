@@ -75,8 +75,9 @@ Blijft over: `Child.n.02` (2), `Family.n.04` (21), `Group.n.01` (139), `Neikomme
 
 Zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20:ent%20/%20a%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g)
 
+Update: `person` → `subject`
 
-
+TODO: als het niet om iemand gaat die in het graf begraven ligt, of waaraan de steen herinnert, dan `subject` weghalen.
 
 ### hco
 
