@@ -66,12 +66,12 @@
     :part :Acts_of_the_Apostles.n.01 ;
     :chapter 8 ;
     :verse "37" ;
-    :scripture <https://www.bible.com/nl/bible/75/ACT.8.37.HTB>
+    :scripture <https://www.bible.com/bible/75/ACT.8.37>
   ]
 ] .
 ```
 
-https://www.bible.com/nl/bible/75/ACT.8.37.HTB
+https://www.bible.com/bible/75/ACT.8.37
 
 ### Een verwijzing naar een tekst in de bijbel
 
@@ -83,12 +83,12 @@ https://www.bible.com/nl/bible/75/ACT.8.37.HTB
     a :BibleReference ;
     :part :Psalm.n.01 ;
     :chapter 27 ;
-    :scripture <https://www.bible.com/nl/bible/75/PSA.27.HTB>
+    :scripture <https://www.bible.com/bible/75/PSA.27>
   ]
 ] .
 ```
 
-https://www.bible.com/nl/bible/75/PSA.27.HTB
+https://www.bible.com/bible/75/PSA.27
 
 ### Een tekst uit een lied
 
