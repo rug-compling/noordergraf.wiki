@@ -34,7 +34,7 @@
      * [Turtle* en SPARQL*](https://w3c.github.io/rdf-star/)
  * [TriG](https://www.w3.org/TR/trig/)
  * [Penman](https://penman.readthedocs.io/)
-
+     * [Smatch (semantic match) tool](https://github.com/snowblink14/smatch)
 
 ## Gestandaardiseerde data
 
