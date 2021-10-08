@@ -79,6 +79,8 @@ Update: `person` → `subject`
 
 TODO: als het niet om iemand gaat die in het graf begraven ligt, of waaraan de steen herinnert, dan `subject` weghalen.
 
+Er is nogal wat variatie tussen hoe entities worden geannoteerd. Kan dat beter? Zie https://github.com/rug-compling/noordergraf/issues/45
+
 ### hco
 
 `hisco` staat op de verkeerde plaats. Bij `occupation` geef je een beroep dat op een andere plaats nog gedefinieerd moet worden. Daar bij die definitie zou `hisco` moeten worden toegevoegd. Net zoals we aparte vocabulaires (met een eigen prefix) hebben voor begraafplaatsen, plaatsen en symbolen, hebben we ook een apart vocabulaire nodig voor beroepen.
