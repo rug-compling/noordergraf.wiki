@@ -79,7 +79,7 @@ Update: `person` → `subject`
 
 TODO: als het niet om iemand gaat die in het graf begraven ligt, of waaraan de steen herinnert, dan `subject` weghalen.
 
-Er is nogal wat variatie tussen hoe entities worden geannoteerd. Kan dat beter? Zie https://github.com/rug-compling/noordergraf/issues/45
+Er is nogal wat variatie tussen hoe entities worden geannoteerd. Kan dat beter? Zie: [Genealogische relaties](https://github.com/rug-compling/noordergraf/issues/45).
 
 ### hco
 
