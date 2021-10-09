@@ -61,25 +61,9 @@ Nieuwe predicaten gebruikt met turtle
 
 ### ent
 
-Voorstel:
+Er blijven entry's over waarvan ik niet weet wat ik ermee moet. Zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20:ent%20/%20a%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
 
- * `person` wanneer het gaat om iemand die bij naam genoemd wordt op de grafsteen
- * `people` wanneer het gaat om een groep die niet weggelaten kan worden, en de leden van de groep worden niet apart genoemd, zoals op [t00021](https://noordergraf.rug.nl/tomb/t00021) (personeel bij de NS)
- * `family`, als `people` voor mensen die tot dezelfde familie behoren
- * `creator`, zie https://github.com/rug-compling/noordergraf/issues/39
- * overige gevallen anders noemen of weglaten, zie https://github.com/rug-compling/noordergraf/issues/33
-
-Gedaan: bij `Person`, `Male`, `Female`: `ent` → `person`
-
-Blijft over: `Child.n.02` (2), `Family.n.04` (21), `Group.n.01` (139), `Neikommeling.n.01` (1), `People.n.01` (1), `Personnel.n.01` (1)
-
-Zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20:ent%20/%20a%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g)
-
-Update: `person` → `subject`
-
-TODO: als het niet om iemand gaat die in het graf begraven ligt, of waaraan de steen herinnert, dan `subject` weghalen.
-
-Er is nogal wat variatie tussen hoe entities worden geannoteerd. Kan dat beter? Zie: [Genealogische relaties](https://github.com/rug-compling/noordergraf/issues/45).
+En er zijn nog steeds groepen. Ik weet niet of die allemaal deel zijn van een :ent. Zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20a%20:Group.n.01%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
 
 ### hco
 
