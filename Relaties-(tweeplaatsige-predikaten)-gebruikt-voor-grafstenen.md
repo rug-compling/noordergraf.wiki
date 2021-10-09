@@ -63,7 +63,7 @@ Nieuwe predicaten gebruikt met turtle
 
 Er blijven entry's over waarvan ik niet weet wat ik ermee moet. Zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20:ent%20/%20a%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
 
-En er zijn nog steeds groepen. Ik weet niet of die allemaal deel zijn van een :ent. Zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20a%20:Group.n.01%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
+En er zijn nog steeds groepen, lang niet allemaal deel van een :ent. Zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20a%20:Group.n.01%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
 
 ### hco
 
