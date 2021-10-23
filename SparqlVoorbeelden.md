@@ -63,10 +63,9 @@ PREFIX : <https://noordergraf.rug.nl/ns#>
 PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
 PREFIX k: <http://franz.com/ns/keyword#>
 
-select ?person ?name ?geo {
-  ?person :pod ?pob .
-  ?pob :name ?name .
-  ?pob :place ?place .
+select ?person ?name {
+  ?person :placeOfDeath / :place ?place .
+  ?place :placename ?name .
   FILTER NOT EXISTS {
     ?place nd:inCircle (:nd
                         k:lat 52.7811 k:lon 6.8994
