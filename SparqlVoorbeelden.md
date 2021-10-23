@@ -30,13 +30,15 @@ PREFIX : <https://noordergraf.rug.nl/ns#>
 PREFIX nd: <http://franz.com/ns/allegrograph/5.0/geo/nd#>
 PREFIX k: <http://franz.com/ns/keyword#>
 
-select ?p {
-  ?p a :Photo .
-  ?p nd:inCircle (:nd
-                  k:lat 52.7811 k:lon 6.8994
-                  k:units k:km k:radius 10   ) .
-}
-```
+select ?person ?name {
+  ?person :placeOfBirth / :place ?place .
+  ?place :placename ?name .
+  FILTER NOT EXISTS {
+    ?place nd:inCircle (:nd
+                        k:lat 52.7811 k:lon 6.8994
+                        k:units k:km k:radius 400   ) .
+  }
+}```
 
 Mensen geboren verder dan 400 km vanaf Emmen:
 
