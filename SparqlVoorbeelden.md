@@ -75,3 +75,30 @@ select ?person ?name ?geo {
   }
 }
 ```
+
+### gotcha
+
+`:Cross` is een subclass van `:Tomb`. Als je zoek met *reasoning* naar alle grafmonumenten, inclusief kruizen, dan doet dit niet wat je zou verwachten:
+
+```sparql
+SELECT DISTINCT ?g {
+  GRAPH ?g {
+    ?g a :Tomb .
+  }
+}
+```
+Er is namelijk wel impliciet een `?g a :Cross`, maar die is niet deel van `GRAPH ?g`. Dat impliciete tripel heeft geen graph.
+
+Zo krijg je wel wat je wilt:
+
+```sparql
+SELECT DISTINCT ?g {
+  GRAPH ?g {
+    ?g a ?a .
+  }
+  ?g a :Tomb .
+}
+```
+
+
+
