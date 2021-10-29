@@ -67,6 +67,8 @@ En er zijn nog groepen die niet deel van een :ent zijn. Zie [hier](https://noord
 
 Voor alles met een groep, zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20a%20:Group.n.01%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
 
+Voor nog een paar problemen, zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20DISTINCT%20?g%20?s%20?o%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20(?s%20?o)%20fti:match%20%22TODO%22%20.%0A%20%20%7D%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20?g%20:text%20?o%20.%20%7D%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20?s%20:fullname%20?n%20.%20%7D%0A%7D%0AORDER%20BY%20?g%20?s%0A).
+
 ### hco
 
 `hisco` staat op de verkeerde plaats. Bij `occupation` geef je een beroep dat op een andere plaats nog gedefinieerd moet worden. Daar bij die definitie zou `hisco` moeten worden toegevoegd. Net zoals we aparte vocabulaires (met een eigen prefix) hebben voor begraafplaatsen, plaatsen en symbolen, hebben we ook een apart vocabulaire nodig voor beroepen.
