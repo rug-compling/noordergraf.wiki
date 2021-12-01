@@ -20,7 +20,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | img | ✔ picture |:Tomb | Getty Vobabularies | een afbeelding (foto, tekening, reliëf) op de grafsteen (1:n) |
 | <s>lan</s> | ✔ <s>language</s> | | | vervalt |
 | <s>lit</s> | ✔ <s>literal text</s> | | | tekst (vervalt) |
-| loc | location | :Occupation | :Location | plaats waar een beroep is uitgeoefend, an  (anders dan `pob` en `pod`) |
+| loc | ✔ location | :Occupation, :Creator, :Family | :Location | plaats waar een beroep is uitgeoefend, an  (anders dan `pob` en `pod`) |
 | mem | member | :Group | :Person | 1. lid van een groep <br> <s>2. (tijd)eenheid (bij een leeftijd)</s> |
 | mem-of    | ✔ partOf | :Location | :Location | |
 | nam | proper name | :Class | xsd:string | naam van een persoon, plaats, organisatie<br> 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen (1:n) |
@@ -68,10 +68,6 @@ Zie https://github.com/rug-compling/noordergraf/issues/27
 ### img
 
 Hernoemd naar `picture`, maar hoe ziet de definitie van zo'n picture er uit?
-
-### loc
-
-Er zijn nog wat aparte gevallen van `loc` over die ik niet hernoemd heb naar `location` omdat ze geen relatie van Occupation naar Location zijn. Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:loc%20/%20a%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
 
 ### mem
 
