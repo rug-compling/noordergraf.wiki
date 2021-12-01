@@ -15,7 +15,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | dod | ✔ dateOfDeath | :Person | :Date | datum van overlijden (1:1) |
 | dur | ✔ period | :Role | :Period | tijdsduur (1:1) |
 | end | ✔ end | :Role | :Date | heeft eigenschap tot datum (1:1) |
-| ent | ✔ *weg* | | |  |
+| <s>ent</s> | ✔  | | |  |
 | hco | hisco | :Occupation | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) (1:n) |
 | img | ✔ picture |:Tomb | Getty Vobabularies | een afbeelding (foto, tekening, reliëf) op de grafsteen (1:n) |
 | <s>lan</s> | ✔ <s>language</s> | | | vervalt |
@@ -58,16 +58,6 @@ Nieuwe predicaten gebruikt met turtle
 | image | :Tomb | :Photo | foto van de grafsteen (meta-data) (1:n) |
 
 ## Opmerkingen
-
-### ent
-
-Er blijven entry's over waarvan ik niet weet wat ik ermee moet. Zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20:ent%20/%20a%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
-
-En er zijn nog groepen die niet deel van een :ent zijn. Zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20a%20:Group.n.01%20.%0A%20%20%20%20FILTER%20NOT%20EXISTS%20%7B%20?x%20:ent%20?a%20.%20%7D%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
-
-Voor alles met een groep, zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20a%20:Group.n.01%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
-
-Voor nog een paar problemen, zie [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20DISTINCT%20?g%20?s%20?o%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20(?s%20?o)%20fti:match%20%22TODO%22%20.%0A%20%20%7D%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20?g%20:text%20?o%20.%20%7D%0A%20%20FILTER%20NOT%20EXISTS%20%7B%20?s%20:fullname%20?n%20.%20%7D%0A%7D%0AORDER%20BY%20?g%20?s%0A).
 
 ### hco
 
