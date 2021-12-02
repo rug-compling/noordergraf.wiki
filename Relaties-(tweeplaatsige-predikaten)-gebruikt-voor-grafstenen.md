@@ -16,7 +16,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | dur | ✔ period | :Role | :Period | tijdsduur (1:1) |
 | end | ✔ end | :Role | :Date | heeft eigenschap tot datum (1:1) |
 | <s>ent</s> | ✔  | | |  |
-| hco | hisco | :Occupation | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) (1:n) |
+| hco | ✔ hisco | :Occupation | `hisco:`... | bijv:  [hisco:04217](https://historyofwork.iisg.nl/list_micro.php?keywords_qt=lstrict&keywords=04217) (1:n) |
 | img | ✔ picture |:Tomb | Getty Vobabularies | een afbeelding (foto, tekening, reliëf) op de grafsteen (1:n) |
 | <s>lan</s> | ✔ <s>language</s> | | | vervalt |
 | <s>lit</s> | ✔ <s>literal text</s> | | | tekst (vervalt) |
@@ -58,12 +58,6 @@ Nieuwe predicaten gebruikt met turtle
 | image | :Tomb | :Photo | foto van de grafsteen (meta-data) (1:n) |
 
 ## Opmerkingen
-
-### hco
-
-`hisco` staat op de verkeerde plaats. Bij `occupation` geef je een beroep dat op een andere plaats nog gedefinieerd moet worden. Daar bij die definitie zou `hisco` moeten worden toegevoegd. Net zoals we aparte vocabulaires (met een eigen prefix) hebben voor begraafplaatsen, plaatsen en symbolen, hebben we ook een apart vocabulaire nodig voor beroepen.
-
-Zie https://github.com/rug-compling/noordergraf/issues/27
 
 ### img
 
