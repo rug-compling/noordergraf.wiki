@@ -21,8 +21,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | <s>lan</s> | ✔ <s>language</s> | | | vervalt |
 | <s>lit</s> | ✔ <s>literal text</s> | | | tekst (vervalt) |
 | loc | ✔ location | :Occupation, :Creator, :Family | :Location | plaats waar een beroep is uitgeoefend, an  (anders dan `pob` en `pod`) |
-| mem | member | :Group | :Person | 1. lid van een groep <br> <s>2. (tijd)eenheid (bij een leeftijd)</s> |
-| mem-of    | ✔ partOf | :Location | :Location | |
+| <s>mem</s> | ✔ weg | | | 1. lid van een groep <br> <s>2. (tijd)eenheid (bij een leeftijd)</s> |
 | nam | proper name | :Class | xsd:string | naam van een persoon, plaats, organisatie<br> 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen (1:n) |
 | <s>num</s> | ✔ <s>number</s> | | xsd:integer | aantal, bij symbolen (vervalt voorlopig) |
 | occ | ✔ occupation | :Person | :Occupation | beroep, functie, positie (1:n) |
@@ -63,13 +62,9 @@ Nieuwe predicaten gebruikt met turtle
 
 Hernoemd naar `picture`, maar hoe ziet de definitie van zo'n picture er uit?
 
-### mem
-
-Nog niet naar gekeken.
-
-Soms is `:mem` van Tomb naar Tomb, zoals [hier](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?a%20%7B%0A%20%20?a%20a%20:Tomb%20.%0A%20%20?a%20:mem%20/%20a%20:Tomb%20.%0A%7D%20ORDER%20BY%20?a).
-
 ### nam
+
+Simpel overal `name` gebruiken kan niet. Zie [hier](https://github.com/rug-compling/noordergraf/issues/51).
 
 Nog niet naar gekeken. Heeft verschillende betekenissen.
 
