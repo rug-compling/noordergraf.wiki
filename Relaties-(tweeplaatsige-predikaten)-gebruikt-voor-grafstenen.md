@@ -58,10 +58,6 @@ Nieuwe predicaten gebruikt met turtle
 
 ## Opmerkingen
 
-### img
-
-Hernoemd naar `picture`, maar hoe ziet de definitie van zo'n picture er uit?
-
 ### nam
 
 Simpel overal `name` gebruiken kan niet. Zie [hier](https://github.com/rug-compling/noordergraf/issues/51).
