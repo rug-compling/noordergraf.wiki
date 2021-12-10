@@ -28,13 +28,13 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | <s>op1</s> | <s>operant 1 (?)</s> | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 | <s>op2</s> | <s>operant 2 (?)</s> | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
 |     | operator | :Measure | :Operator | |
-| <s>ord</s> | <s>ordinal</s> | | xsd:integer | gebruikt voor nummer van bijbelvers of bijbelhoofdstuk, zie https://github.com/rug-compling/noordergraf/issues/14 |
+| <s>ord</s> | ✔  <s>ordinal</s> | | xsd:integer | gebruikt voor nummer van bijbelvers of bijbelhoofdstuk, zie https://github.com/rug-compling/noordergraf/issues/14 |
 | org | ✔ organisation | :Occupation | :Organisation | organisatie, bedrijf, school, instelling (1:n) |
 | pfx | ✔ prefix | :Person | xsd:string | voorvoegsel, voorafgaand aan een naam (1:n)|
 | pob | ✔ placeOfBirth | :Person | :Location | geboorteplaats (1:1) |
 | pod | ✔ placeOfDeath | :Person | :Location | plaats van overlijden (1:1) |
-| <s>prt</s> | <s>part</s> | | | 1. deel van samengesteld symbool <br> 2. deel van bijbeltekst  --> vervalt |
-| qua | quantity | :Measure | xsd:decimal | hoeveelheid |
+| <s>prt</s> | ✔ <s>part</s> | | | 1. deel van samengesteld symbool <br> 2. deel van bijbeltekst  --> vervalt |
+| <s>qua</s> | ✔ | -- | -- | hoeveelheid |
 | quo | quote | :Quote | xsd:string | grafschrift |
 |    ref     | quotation | :Tomb | :Quote |  verwijzing naar bijbeltekst or literatuur/muziek |
 | rol | role | :Person | :Role | een familierelatie, van subject naar type relatie |
@@ -64,24 +64,9 @@ Simpel overal `name` gebruiken kan niet. Zie [hier](https://github.com/rug-compl
 
 Nog niet naar gekeken. Heeft verschillende betekenissen.
 
-### operator
-
-Van Measure naar Operator, maar gebruiken we dit nog ergens?
-
-### ord, prt
-
-Zie https://github.com/rug-compling/noordergraf/wiki/:Tomb-%E2%86%92-:Quote
-
-### qua
-
-Nog niet naar gekeken. Vervalt?
-
 ### quo, ref
 
 Zie https://github.com/rug-compling/noordergraf/wiki/:Tomb-%E2%86%92-:Quote
-
-En elke quote die niet direct onder Tomb valt zou verplaatst moeten worden, toch? 
-Zoals [deze](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20a%20?type%20.%0A%20%20%20%20?a%20:quo%20?b%20.%0A%20%20%20%20FILTER%20(%20?type%20!=%20:Tomb%20)%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g).
 
 ### rol
 
