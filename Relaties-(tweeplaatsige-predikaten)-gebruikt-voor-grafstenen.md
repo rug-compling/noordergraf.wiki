@@ -68,47 +68,10 @@ Nog niet naar gekeken. Heeft verschillende betekenissen.
 
 Zie https://github.com/rug-compling/noordergraf/wiki/:Tomb-%E2%86%92-:Quote
 
-### rol
-
-Nog niet naar gekeken. Hier was toch iets speciaals mee?
-
-### sub
-
-Weg? Zie ook https://github.com/rug-compling/noordergraf/issues/33
-
 ### sym
 
 Zie https://github.com/rug-compling/noordergraf/issues/29
 
-### tgt
-
-Nog niet gedaan. Mogelijke probleemgevallen:
-
- * https://noordergraf.rug.nl/tomb/t00021
- * https://noordergraf.rug.nl/tomb/t00431
- * https://noordergraf.rug.nl/tomb/t00704
- * https://noordergraf.rug.nl/tomb/t00720
- * https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:tgt%20/%20a%20:People.n.01%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
- * https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:tgt%20/%20a%20:Tomb%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
-
-### thm
-
-Nog niet naar gekeken, maar het zijn niet alleen verwijzingen naar persoon op afbeelding. Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:thm%20/%20a%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
-
-### ttl
-
-Verschillende toepassingen. Zie [lijst](https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:ttl%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g)
-
- * [t00000](https://noordergraf.rug.nl/tomb/t00000)
- * [t00430](https://noordergraf.rug.nl/tomb/t00430) (aangepast)
- * [t00891](https://noordergraf.rug.nl/tomb/t00891) (aangepast)
- * [t00896](https://noordergraf.rug.nl/tomb/t00896)
- * [t00936](https://noordergraf.rug.nl/tomb/t00936)
-
 ### txt
 
 Alles omzetten in quote? Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:txt%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
-
-### uom
-
-Komt niet voor.
