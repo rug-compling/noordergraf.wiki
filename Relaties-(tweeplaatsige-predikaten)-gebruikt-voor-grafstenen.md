@@ -40,7 +40,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | rol | role | :Person | :Role | een familierelatie, van subject naar type relatie |
 | sfx | ✔ suffix | :Person | xsd:string | toevoeging achter de naam (1:n) |
 | **sub** | sub (?) | | | <s>1. onderdeel van samengestelde waarde (bij `age`),</s> zie issue #31 <br> 2. i.p.v. `mem` bij groep als een aantal wordt genoemd |
-| <s>sup</s> | <s>supports</s> | | | eenmalig gebruik bij symbool, `pigeon.n.01 sup branch.n.02`, voor duif met tak in de snavel (vervalt voorlopig) |
+| <s>sup</s> | ✔ <s>supports</s> | | | eenmalig gebruik bij symbool, `pigeon.n.01 sup branch.n.02`, voor duif met tak in de snavel (vervalt voorlopig) |
 | sym | symbol | :Tomb | Getty Vocabulary | symbol that appears on a tombstone 1:n |
 | tgt | target | :Role | :Person | een familierelatie, van type relatie naar object |
 | thm | theme | :Image | :Class | 1. nadere specificatie bij beroepsaanduiding <br> 2. verwijzing naar persoon op afbeelding |
@@ -75,10 +75,6 @@ Nog niet naar gekeken. Hier was toch iets speciaals mee?
 ### sub
 
 Weg? Zie ook https://github.com/rug-compling/noordergraf/issues/33
-
-### sup
-
-Nog niet naar gekeken. Je kunt samengestelde symbolen ook als eenheid opnemen, zoals passer en winkelhaak.
 
 ### sym
 
