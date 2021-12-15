@@ -37,16 +37,16 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | <s>qua</s> | ✔ | -- | -- | hoeveelheid |
 | quo | quote | :Quote | xsd:string | grafschrift |
 |    ref     | quotation | :Tomb | :Quote |  verwijzing naar bijbeltekst or literatuur/muziek |
-| rol | role | :Person | :Role | een familierelatie, van subject naar type relatie |
+| rol | ✔ role | :Person | :Role | een familierelatie, van subject naar type relatie |
 | sfx | ✔ suffix | :Person | xsd:string | toevoeging achter de naam (1:n) |
-| **sub** | sub (?) | | | <s>1. onderdeel van samengestelde waarde (bij `age`),</s> zie issue #31 <br> 2. i.p.v. `mem` bij groep als een aantal wordt genoemd |
+| <s>sub</s> | ✔ <s>sub</s> (?) | | | <s>1. onderdeel van samengestelde waarde (bij `age`),</s> zie issue #31 <br> 2. i.p.v. `mem` bij groep als een aantal wordt genoemd |
 | <s>sup</s> | ✔ <s>supports</s> | | | eenmalig gebruik bij symbool, `pigeon.n.01 sup branch.n.02`, voor duif met tak in de snavel (vervalt voorlopig) |
 | sym | symbol | :Tomb | Getty Vocabulary | symbol that appears on a tombstone 1:n |
-| tgt | target | :Role | :Person | een familierelatie, van type relatie naar object |
-| thm | theme | :Image | :Class | 1. nadere specificatie bij beroepsaanduiding <br> 2. verwijzing naar persoon op afbeelding |
-| ttl | title | :Person | xsd:string | 1. titel van een persoon <br> 2. titel van een functie |
+| tgt | ✔ target | :Role | :Person | een familierelatie, van type relatie naar object |
+| thm | ✔ theme | :Image | :Class | 1. nadere specificatie bij beroepsaanduiding <br> 2. verwijzing naar persoon op afbeelding |
+| ttl | ✔ title | :Person | xsd:string | 1. titel van een persoon <br> 2. titel van een functie |
 | txt | text | :Tomb | xsd:string | 1. grafschrift (gelijk aan `quo`) <br> <s>2. citaat uit de bijbel</s> <br> <s>3. genest in een `quo`</s> |
-| uom | unit <s>of measurement</s> | :Measure | :Unit
+| <s>uom</s> | ✔ unit <s>of measurement</s> | :Measure | :Unit
 
 Nieuwe predicaten gebruikt met turtle
 
@@ -61,8 +61,6 @@ Nieuwe predicaten gebruikt met turtle
 ### nam
 
 Simpel overal `name` gebruiken kan niet. Zie [hier](https://github.com/rug-compling/noordergraf/issues/51).
-
-Nog niet naar gekeken. Heeft verschillende betekenissen.
 
 ### quo, ref
 
