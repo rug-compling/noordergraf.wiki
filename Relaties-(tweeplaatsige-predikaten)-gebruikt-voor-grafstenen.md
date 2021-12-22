@@ -22,7 +22,7 @@ Dit is de lijst van predicaten die in de penman-notatie werden gebruikt. Dit moe
 | <s>lit</s> | ✔ <s>literal text</s> | | | tekst (vervalt) |
 | loc | ✔ location | :Occupation, :Creator, :Family | :Location | plaats waar een beroep is uitgeoefend, an  (anders dan `pob` en `pod`) |
 | <s>mem</s> | ✔ weg | | | 1. lid van een groep <br> <s>2. (tijd)eenheid (bij een leeftijd)</s> |
-| nam | proper name | :Class | xsd:string | naam van een persoon, plaats, organisatie<br> 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen (1:n) |
+| nam | ✔ proper name | :Class | xsd:string | naam van een persoon, plaats, organisatie<br> 1. naam van een persoon <br> 2. familienaam <br> 3. naam van bedrijf, instelling, overigen (1:n) |
 | <s>num</s> | ✔ <s>number</s> | | xsd:integer | aantal, bij symbolen (vervalt voorlopig) |
 | occ | ✔ occupation | :Person | :Occupation | beroep, functie, positie (1:n) |
 | <s>op1</s> | <s>operant 1 (?)</s> | | | gebruikt bij `age` en `dur` als modifier, problematisch, vergelijk `apx` |
@@ -57,10 +57,6 @@ Nieuwe predicaten gebruikt met turtle
 | image | :Tomb | :Photo | foto van de grafsteen (meta-data) (1:n) |
 
 ## Opmerkingen
-
-### nam
-
-Simpel overal `name` gebruiken kan niet. Zie [hier](https://github.com/rug-compling/noordergraf/issues/51).
 
 ### quo, ref
 
