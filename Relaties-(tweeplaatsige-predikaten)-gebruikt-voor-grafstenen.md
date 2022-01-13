@@ -62,10 +62,6 @@ Nieuwe predicaten gebruikt met turtle
 
 Zie https://github.com/rug-compling/noordergraf/wiki/:Tomb-%E2%86%92-:Quote
 
-### sym
-
-Zie https://github.com/rug-compling/noordergraf/issues/29
-
 ### txt
 
 Alles omzetten in quote? Zie https://noordergraf.rug.nl:10036/#/repositories/noordergraf/query/d/SELECT%20?g%20?a%20?b%20%7B%0A%20%20GRAPH%20?g%20%7B%0A%20%20%20%20?a%20%5Ea%20/%20:txt%20?b%20.%0A%20%20%7D%0A%7D%20ORDER%20BY%20?g
