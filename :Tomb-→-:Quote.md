@@ -73,6 +73,8 @@
 
 https://www.bible.com/bible/75/ACT.8.37
 
+[voorbeeld](https://noordergraf.rug.nl/img/t00323.jpg)
+
 ### Een verwijzing naar een tekst in de bijbel
 
 ```turtle
