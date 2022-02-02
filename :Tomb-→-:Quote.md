@@ -144,7 +144,7 @@ of t wer altied wel weer licht."""@gos ;
     :author "Ede Staal" ;
     :title "t Het nog nooit zo donker west"@gos ;
     :albumTitle "Mien toentje"@gos ;
-    :albumTrack 2 ;
+    :albumTrack "A2" ;
     :date "1984"^^xsd:gYear ;
     :discogs discogs:850334 ;
     :source <https://open.spotify.com/track/4LT5hf3slQFGjXkXeG2wE7>
