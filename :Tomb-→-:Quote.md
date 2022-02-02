@@ -50,7 +50,7 @@
   :reference [
     a :Reference ;
     :author "Albert Einstein" ;
-    :fullQuote "God doesn’t play dice with the universe"@eng
+    :fullQuote "Die Quantenmechanik ist sehr achtunggebietend. Aber eine innere Stimme sagt mir, daß das noch nicht der wahre Jakob ist. Die Theorie liefert viel, aber dem Geheimnis des Alten bringt sie uns kaum näher. Jedenfalls bin ich überzeugt, daß der nicht würfelt."@deu
   ]
 ] .
 ```
