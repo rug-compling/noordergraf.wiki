@@ -92,6 +92,44 @@ https://www.bible.com/bible/75/ACT.8.37
 
 https://www.bible.com/bible/75/PSA.27
 
+### Een bijbelcitaat met verwijzing
+
+```turtle
+:quote [
+  a :Quote ;
+  :text """Want het leven is mij Christus en het sterven is mij gewin.
+philip. 1:21""" ;
+  :reference [
+    a :BibleReference ;
+    :chapter 1 ;
+    :verse "21" ;
+    :part :Epistle_to_the_Philippians.n.01 ;
+    :scripture <https://www.bible.com/bible/75/PHP.1.21>
+  ] ;
+] .
+```
+
+of zo:
+
+```turtle
+:quote [
+  a :Quote ;
+  :text "Want het leven is mij Christus en het sterven is mij gewin." ;
+  :text "philip. 1:21" ;
+  :reference [
+    a :BibleReference ;
+    :chapter 1 ;
+    :verse "21" ;
+    :part :Epistle_to_the_Philippians.n.01;
+    :scripture <https://www.bible.com/bible/75/PHP.1.21>
+  ] ;
+] .
+```
+
+https://www.bible.com/bible/75/PHP.1.21
+
+[voorbeeld](https://noordergraf.rug.nl/img/t00382.jpg)
+
 ### Een tekst uit een lied
 
 ```turtle
