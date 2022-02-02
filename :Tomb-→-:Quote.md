@@ -50,7 +50,9 @@
   :reference [
     a :Reference ;
     :author "Albert Einstein" ;
-    :fullQuote "Die Quantenmechanik ist sehr achtunggebietend. Aber eine innere Stimme sagt mir, daß das noch nicht der wahre Jakob ist. Die Theorie liefert viel, aber dem Geheimnis des Alten bringt sie uns kaum näher. Jedenfalls bin ich überzeugt, daß der nicht würfelt."@deu
+    :fullQuote "Die Quantenmechanik ist sehr achtunggebietend. Aber eine innere Stimme sagt mir, daß das noch nicht der wahre Jakob ist. Die Theorie liefert viel, aber dem Geheimnis des Alten bringt sie uns kaum näher. Jedenfalls bin ich überzeugt, daß der nicht würfelt."@deu ;
+    :date "1926-12-04"^^xsd:date ;
+    rdfs:seeAlso <https://de.wikipedia.org/wiki/Gott_w%C3%BCrfelt_nicht>
   ]
 ] .
 ```
