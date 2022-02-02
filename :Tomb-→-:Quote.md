@@ -57,6 +57,8 @@
 ] .
 ```
 
+(Het is een citaat uit een brief, dus misschien zou je hier `:LetterReference` moeten gebruiken, met ook een veld voor de naam van de geadresseerde.)
+
 ### Een bijbelcitaat
 
 ```turtle
