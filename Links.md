@@ -69,10 +69,13 @@
  * [Platform Linked Data Nederland](https://www.pldn.nl/)
  * [Wikipedia: Linked data](https://en.wikipedia.org/wiki/Linked_data)
  * [Open Archives Initiative](https://www.openarchives.org/)
- * [About: persoon](https://dbpedia.org/ontology/Person)
+ * [DBpedia](https://www.dbpedia.org/)
+     * [About: persoon](https://dbpedia.org/ontology/Person)
  * [Linked Open Data | Nationaal Archief](https://www.nationaalarchief.nl/archiveren/kennisbank/linked-open-data)
  * [Extension for Biographical Ontology (BIO)](http://dati.cdec.it/lod/bio-ext/)
  * [Linked Open Vocabularies](https://lov.linkeddata.es/dataset/lov) — Zoek waar termen worden gebruikt
+ * [namespace lookup for RDF developers](https://prefix.cc/)
+ * [Identifiers.org Resolution Service](https://identifiers.org/)
 
 ## Validatie
 
