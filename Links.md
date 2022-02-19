@@ -83,6 +83,7 @@
  * [Inleiding over het verschil tussen OWL en SHACL](https://spinrdf.org/shacl-and-owl.html)
  * [SHACL](https://www.w3.org/TR/shacl/)
  * boek: [Validating RDF Data](https://book.validatingrdf.com/)
+ * implementatie: [TopBraid SHACL API](https://github.com/TopQuadrant/shacl)
  * [Handleiding validatie van RDF met SHACL](https://www.itb.ec.europa.eu/docs/guides/latest/validatingRDF/)
 
 ## Databases
