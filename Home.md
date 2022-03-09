@@ -15,7 +15,7 @@
 | Linked Open Data | hoe toegankelijk is ons dataformaat, sluit het aan bij de praktijk van het semantic web? |
 | vocabulary | deels gedaan, met basic rdf + rdfs (skos? owl?) |
 | verificatie | klaar, met shacl, en Go voor moeilijke gevallen |
-| inhoudelijke correcties van oude data | TODOs in turtle-bestanden; koppelingen van graven aan begraafplaatsen moeten nog gecontroleerd worden |
+| inhoudelijke correcties van oude data | TODOs in turtle-bestanden; koppelingen van graven aan begraafplaatsen [moeten nog gecontroleerd worden](https://github.com/rug-compling/noordergraf/issues/3) |
 
 ## Zoeken
 
