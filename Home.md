@@ -9,7 +9,7 @@
 ## Data
 
  * Linked Open Data (semantic web)
- * vocabulary: basic rdf + rdfs (skos, owl)
+ * vocabulary: basic rdf + rdfs (skos? owl?)
  * verificatie: shacl, Go voor moeilijke gevallen
  * inhoudelijke correcties van oude data
 
