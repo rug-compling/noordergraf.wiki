@@ -9,10 +9,9 @@
 ## Data
 
  * Linked Open Data (semantic web)
- * vocabulary
- * verificatie
-
-De vraag hierbij is welke standaarden we gebruiken: basic rdf + rdfs, skos, owl, shacl
+ * vocabulary: basic rdf + rdfs (skos, owl)
+ * verificatie: shacl, Go voor moeilijke gevallen
+ * inhoudelijke correcties van oude data
 
 ## Zoeken
 
