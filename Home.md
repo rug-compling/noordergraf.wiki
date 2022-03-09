@@ -2,16 +2,20 @@
 
 ## Server
 
- * opslag van data
- * webserver
- * Sparql engine
+| onderwerp | status |
+|-----------|--------|
+| opslag van data | geregeld: bij RuG met backup op github |
+| webserver | draait |
+| Sparql engine | draait |
 
 ## Data
 
- * Linked Open Data (semantic web)
- * vocabulary: basic rdf + rdfs (skos? owl?)
- * verificatie: shacl, Go voor moeilijke gevallen
- * inhoudelijke correcties van oude data
+| onderwerp | status |
+|-----------|--------|
+| Linked Open Data | hoe toegankelijk is ons dataformaat, sluit het aan bij de praktijk van het semantic web? |
+| vocabulary | deels gedaan, met basic rdf + rdfs (skos? owl?) |
+| verificatie | klaar, met shacl, en Go voor moeilijke gevallen |
+| inhoudelijke correcties van oude data | TODOs in turtle-bestanden; links tussen graf en begraafplaat moet nog gecontroleerd worden |
 
 ## Zoeken
 
