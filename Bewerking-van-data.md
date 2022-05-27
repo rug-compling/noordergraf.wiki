@@ -8,6 +8,7 @@ te zien krijgen over een graf of een persoon (of misschien over een
 begraafplaats). Persoonsgegevens, foto, kaart en dergelijke. Dit is dus
 NIET de pagina van de URL van de data, zoals nu nog het geval is als je iets zoekt,
 maar wel met eventueel een link naar die pagina.
+(Of misschien ook wel. Zie [voorbeeld](https://noordergraf.rug.nl/demo/item.html). Lees ook [dit](https://noordergraf.rug.nl/demo/README.md).)
 
 Bij de gegevens moet een link staan waarmee de bezoeker fouten en/of
 correcties kan doorgeven. Dit kan per e-mail, in een bericht waar
