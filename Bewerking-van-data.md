@@ -28,6 +28,8 @@ worden, zoals namen, data, plaatsnamen.
 Gegevens worden opgeslagen voor verdere controle en verwerking door
 beheerders.
 
+Voorbeeld [hier](https://noordergraf.rug.nl/subjects/).
+
 ## Gevorderde bewerkers
 
 Zij kunnen rechtstreeks alle items en andere data bewerken, of
