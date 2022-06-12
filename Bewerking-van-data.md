@@ -28,7 +28,7 @@ worden, zoals namen, data, plaatsnamen.
 Gegevens worden opgeslagen voor verdere controle en verwerking door
 beheerders.
 
-Zie [voorbeeld](https://noordergraf.rug.nl/cs/subjects/).
+Zie [hier](https://noordergraf.rug.nl/cs/).
 
 ## Gevorderde bewerkers
 
