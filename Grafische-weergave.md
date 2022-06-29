@@ -6,4 +6,4 @@ Met Gruff kun je de data op meerdere manieren visualiseren, onder andere met div
 
 Onderstaande afbeelding laat **een deel van** de graaf voor [T00031](https://noordergraf.rug.nl/item/T00031) zien, met en paar links naar spul daarbuiten.
 
-![gruff](https://user-images.githubusercontent.com/829557/176479228-a308557d-ca52-49d3-a288-b108fd15e05e.png)
+![gruff](https://noordergraf.rug.nl/docs/img/gruff.png)
