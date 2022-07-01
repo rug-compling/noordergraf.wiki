@@ -8,6 +8,10 @@ Onderstaande afbeelding laat **een deel van** de graaf voor [T00031](https://noo
 
 ![gruff](https://user-images.githubusercontent.com/829557/176479228-a308557d-ca52-49d3-a288-b108fd15e05e.png)
 
+## Dot
+
+[Hier](https://noordergraf.rug.nl/tmp/dot/) staan wat voorbeelden gemaakt met `dot`, de complete graaf voor  [T00031](https://noordergraf.rug.nl/item/T00031).
+
 ## Zie ook
 
  * [D3 networks](https://observablehq.com/@d3/gallery#networks)
