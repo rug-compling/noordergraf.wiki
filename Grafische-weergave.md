@@ -12,8 +12,13 @@ Onderstaande afbeelding laat **een deel van** de graaf voor [T00031](https://noo
 
 [Hier](https://noordergraf.rug.nl/tmp/dot/) staan wat voorbeelden gemaakt met `dot`, de complete graaf voor  [T00031](https://noordergraf.rug.nl/item/T00031).
 
+Afbeelding wordt gemaakt op de server. Interactie zou betekenen bij elke aanpassing nieuwe afbeelding laten maken door server. Dat kan, maar ik weet niet of dat te traag is.
+
+## [D3](https://d3js.org/)
+
+[Hier](https://noordergraf.rug.nl/tmp/d3/) met wat andere data. Reageert op muisklik, en die zou je kunnen gebruiken voor toevoegen of verwijderen van nodes. Label bij node als mouse-over. Nog niet ontdekt of er labels bij de links kunnen.
+
 ## Zie ook
 
- * [D3 networks](https://observablehq.com/@d3/gallery#networks)
  * [Cytoscape.js](https://js.cytoscape.org/)
  * [Sigma.js](https://www.sigmajs.org/)
