@@ -12,7 +12,8 @@ Onderstaande afbeelding laat **een deel van** de graaf voor [T00031](https://noo
 
 [Hier](https://noordergraf.rug.nl/tmp/dot/) staan wat voorbeelden gemaakt met `dot`, de complete graaf voor  [T00031](https://noordergraf.rug.nl/item/T00031).
 
-Afbeelding wordt gemaakt op de server. Interactie zou betekenen bij elke aanpassing nieuwe afbeelding laten maken door server. Dat kan, maar ik weet niet of dat te traag is.
+Dit kan ook met uitvoer als svg, in een html-pagina ingevoegd. Dan is interactie ook mogelijk.
+Maar de afbeelding wordt gemaakt op de server. Interactie zou betekenen bij elke aanpassing nieuwe afbeelding laten maken door server. Dat kan, maar ik weet niet of dat te traag is.
 
 ## [D3](https://d3js.org/)
 
