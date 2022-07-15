@@ -21,4 +21,5 @@ Voorbeeld:
 ## Zie ook
 
  * [Cytoscape.js](https://js.cytoscape.org/)
+ * [Mermaid](https://mermaid-js.github.io/)
  * [Sigma.js](https://www.sigmajs.org/)
