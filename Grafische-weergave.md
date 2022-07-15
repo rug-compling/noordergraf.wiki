@@ -10,16 +10,9 @@ Onderstaande afbeelding laat **een deel van** de graaf voor [T00031](https://noo
 
 ## Dot
 
-Enkele voorbeelden:
+Voorbeeld:
 
- * https://noordergraf.rug.nl/bin/ttl2svg?t=item:T00004&f=dot
- * https://noordergraf.rug.nl/bin/ttl2svg?t=item:T00004&f=fdp
- * https://noordergraf.rug.nl/bin/ttl2svg?t=item:T00004&f=sfdp
-
-Je kunt een ander item (of plaats of site) kiezen door de url aan te passen.
-
-Interactie ook mogelijk.
-Maar de afbeelding wordt gemaakt op de server. Interactie zou betekenen bij elke aanpassing nieuwe afbeelding laten maken door server. Dat kan, maar ik weet niet of dat te traag is.
+ * https://noordergraf.rug.nl/bin/ttl2svg?t=item:T00004
 
 ## [D3](https://d3js.org/)
 
