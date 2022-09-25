@@ -75,19 +75,6 @@ select ?person ?name {
 }
 ```
 
-Zoek op naam met soundex:
-
-```sparql
-PREFIX : <https://noordergraf.rug.nl/ns#>
-SELECT DISTINCT ?graph ?p ?o {
-  GRAPH ?graph {
-    ?p :name ?s .
-    ( ?s ?o ) fti:match ( "jansen" "fullname" ) .
-  }
-}
-ORDER BY ?graph ?p
-```
-
 ### gotcha
 
 `:Cross` is een subclass van `:Tomb`. Als je zoek met *reasoning* naar alle grafmonumenten, inclusief kruizen, dan doet dit niet wat je zou verwachten:
