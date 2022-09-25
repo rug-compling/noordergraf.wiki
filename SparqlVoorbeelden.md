@@ -66,7 +66,7 @@ PREFIX k: <http://franz.com/ns/keyword#>
 
 select ?person ?name {
   ?person :placeOfDeath / :place ?place .
-  ?place :placename ?name .
+  ?place :placeName ?name .
   FILTER NOT EXISTS {
     ?place nd:inCircle (:nd
                         k:lat 52.7811 k:lon 6.8994
