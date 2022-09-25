@@ -32,9 +32,10 @@ PREFIX k: <http://franz.com/ns/keyword#>
 
 select ?p {
   ?p a :Photo .
-  ?p nd:inCircle (:nd
+  ?i :photo ?p .
+  ?i nd:inCircle (:nd
                   k:lat 52.7811 k:lon 6.8994
-                  k:units k:km k:radius 10   ) .
+                  k:units k:km k:radius 10  ) .
 }
 ```
 
