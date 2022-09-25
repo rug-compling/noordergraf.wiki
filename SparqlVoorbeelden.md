@@ -48,7 +48,7 @@ PREFIX k: <http://franz.com/ns/keyword#>
 
 SELECT ?person ?name {
   ?person :placeOfBirth / :place ?place .
-  ?place :placename ?name .
+  ?place :placeName ?name .
   FILTER NOT EXISTS {
     ?place nd:inCircle (:nd
                         k:lat 52.7811 k:lon 6.8994
